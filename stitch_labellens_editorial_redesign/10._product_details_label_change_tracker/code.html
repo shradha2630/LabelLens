@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details &amp; Label Change Tracker — LabelLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F4EBDD',
+        'deep-espresso': '#29211D',
+        'muted-olive': '#69734E',
+        'forest-green': '#244B38',
+        'terracotta': '#C76E45',
+        'soft-beige': '#E7D7C3',
+        'off-white': '#FFFDF8',
+        'primary-30': '#274E3B',
+        'primary-90': '#C1EDD2',
+        'primary-95': '#CFFBE0',
+        'secondary-30': '#78310C',
+        'secondary-90': '#FFDBCD',
+        'secondary-95': '#FFEDE7',
+        'tertiary-90': '#DDE8BA',
+        'tertiary-95': '#EBF6C8',
+        'neutral-30': '#4F4540',
+        'neutral-40': '#675C57',
+        'neutral-50': '#80756F',
+        'neutral-80': '#D2C4BD',
+        'light-primary': '#244B38',
+        'light-on-primary': '#FFFDF8',
+        'light-primary-container': '#C1EDD2',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#C76E45',
+        'light-on-secondary': '#251D1A',
+        'light-secondary-container': '#FFDBCD',
+        'light-on-secondary-container': '#360F00',
+        'light-tertiary': '#69734E',
+        'light-on-tertiary': '#FFFDF8',
+        'light-tertiary-container': '#DDE8BA',
+        'light-on-tertiary-container': '#161E03',
+        'light-surface': '#F4EBDD',
+        'light-surface-dim': '#E7D7C3',
+        'light-surface-bright': '#FFFDF8',
+        'light-surface-container-lowest': '#FFFDF8',
+        'light-surface-container-low': '#F9F3E8',
+        'light-surface-container': '#E7D7C3',
+        'light-surface-container-high': '#DFCBB3',
+        'light-on-surface': '#29211D',
+        'light-surface-variant': '#E7D7C3',
+        'light-on-surface-variant': '#4F4540',
+        'light-outline': '#80756F',
+        'light-outline-variant': '#D2C4BD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFDF8',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col pb-24 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Unified Responsive Web Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 lg:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../01-landing/LandingHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md italic leading-none text-light-on-surface">LabelLens</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">Read beyond the label</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary modules" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../04-product-analysis/ProductAnalysisDashboard.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Understand</a>
+          <a href="../09-label-transparency/LabelTransparencyReport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Verify</a>
+          <a href="../06-product-comparison/ProductComparison.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Compare</a>
+          <a href="../08-ask-labellens/AskLabelLens.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Discover</a>
+          <a href="../07-scan-history/ScanHistory.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Track</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../08-ask-labellens/AskLabelLens.html" aria-label="Ask LabelLens" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+          </a>
+          <a href="../11-preferences/PreferencesSettings.html" aria-label="Language and Preferences" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">EN</span>
+          </a>
+          <a href="../02-scan-experience/ScanExperience.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30 transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Scan a Product</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Product Identity Header -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg">
+        <div class="lg:col-span-3 rounded-lg overflow-hidden border border-light-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAC4R9By_sUbBBdf7jUg02_Z9GCUJXGUwAzsw87AMK-l2824-L7sgIi4RqSydbAuprf8W9i92Ci-ovJZdWhhCVNWnYLNfjbTcORkboLfA_nsJ_vFZQfKLBFUxqfr886QONRODfuHXgmq0-s0j3jC8RqeZM0Pcyod36V8Mjv3TN2RWtwpgWtZM5KVrS9_hxY5jsn9zYUVYnQ7TxrkLOU2RSGY21dQjtwJ03rt0UXoHVJhy_WTL72_VSplAVxgxI" alt="Paper Boat Aamras Mango Drink 200ml" class="w-full h-48 object-cover">
+        </div>
+        <div class="lg:col-span-9 flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-2">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface">PAPER BOAT • HECTOR BEVERAGES</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">2 Scans Compared</span>
+          </div>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+            Aamras Mango Drink <span class="italic text-light-on-surface-variant">(200ml Pack)</span>
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Comparing your <strong>12 Aug 2026</strong> scan against your <strong>02 Dec 2026</strong> scan. Actual label changes are separated from OCR readability differences.
+          </p>
+        </div>
+      </section>
+
+      <!-- Confirmed Label Changes vs OCR Uncertainty -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Detected Differences (Aug vs Dec 2026)</h2>
+
+          <!-- Change 1: Confirmed Nutrition Change -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">NUTRITION • CONFIRMED LABEL CHANGE</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">99% OCR both scans</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Added Sugar per 100ml</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-low">
+                <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">12 AUG 2026</p>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">10.4 g</p>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-light-secondary-container/50 border border-terracotta/30">
+                <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">02 DEC 2026</p>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">8.6 g (-1.8 g)</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Change 2: Confirmed Ingredient Change -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">INGREDIENTS • CONFIRMED LABEL CHANGE</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">97% OCR both scans</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Mango Pulp Percentage</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Alphonso &amp; Totapuri mango pulp increased from <strong>45%</strong> (Aug 2026) to <strong>48%</strong> (Dec 2026).
+            </p>
+          </article>
+
+          <!-- Change 3: OCR Uncertainty (Not a formulation change) -->
+          <article class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">PACKAGING • EXTRACTION UNCERTAINTY</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md">Not a product change</span>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Vitamin C (Ascorbic Acid) Value</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              The Aug 2026 photo had glare over the Vitamin C line (64% OCR confidence). The Dec 2026 scan reads <strong>12 mg / 100ml</strong> clearly.
+            </p>
+          </article>
+        </div>
+
+        <!-- Previous Scans Timeline -->
+        <aside class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md self-start">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Scan Timeline</h2>
+          <div class="flex flex-col gap-gutter-md">
+            <div class="p-gutter-md rounded-lg bg-light-primary-container/40 border border-light-primary">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">02 DEC 2026 • CURRENT</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Batch PB-2611 • MRP ₹25</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">94% OCR • 3 sides captured</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">12 AUG 2026 • BASELINE</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Batch PB-2607 • MRP ₹25</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">91% OCR • 2 sides captured</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5">
+      <div class="max-w-md mx-auto grid grid-cols-5 items-center text-center">
+        <a href="../01-landing/LandingHome.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Analysis</span>
+        </a>
+        <a href="../02-scan-experience/ScanExperience.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="w-10 h-10 -mt-4 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-md">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Scan</span>
+        </a>
+        <a href="../06-product-comparison/ProductComparison.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">compare_arrows</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Compare</span>
+        </a>
+        <a href="../07-scan-history/ScanHistory.html" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-light-primary font-bold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Track</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

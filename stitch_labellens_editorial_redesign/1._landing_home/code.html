@@ -1,0 +1,495 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LabelLens — Read beyond the label</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F4EBDD',
+        'deep-espresso': '#29211D',
+        'muted-olive': '#69734E',
+        'forest-green': '#244B38',
+        'terracotta': '#C76E45',
+        'soft-beige': '#E7D7C3',
+        'off-white': '#FFFDF8',
+        'primary-30': '#274E3B',
+        'primary-90': '#C1EDD2',
+        'primary-95': '#CFFBE0',
+        'secondary-30': '#78310C',
+        'secondary-90': '#FFDBCD',
+        'secondary-95': '#FFEDE7',
+        'tertiary-90': '#DDE8BA',
+        'tertiary-95': '#EBF6C8',
+        'neutral-30': '#4F4540',
+        'neutral-40': '#675C57',
+        'neutral-50': '#80756F',
+        'neutral-80': '#D2C4BD',
+        'light-primary': '#244B38',
+        'light-on-primary': '#FFFDF8',
+        'light-primary-container': '#C1EDD2',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#C76E45',
+        'light-on-secondary': '#251D1A',
+        'light-secondary-container': '#FFDBCD',
+        'light-on-secondary-container': '#360F00',
+        'light-tertiary': '#69734E',
+        'light-on-tertiary': '#FFFDF8',
+        'light-tertiary-container': '#DDE8BA',
+        'light-on-tertiary-container': '#161E03',
+        'light-surface': '#F4EBDD',
+        'light-surface-dim': '#E7D7C3',
+        'light-surface-bright': '#FFFDF8',
+        'light-surface-container-lowest': '#FFFDF8',
+        'light-surface-container-low': '#F9F3E8',
+        'light-surface-container': '#E7D7C3',
+        'light-surface-container-high': '#DFCBB3',
+        'light-on-surface': '#29211D',
+        'light-surface-variant': '#E7D7C3',
+        'light-on-surface-variant': '#4F4540',
+        'light-outline': '#80756F',
+        'light-outline-variant': '#D2C4BD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFDF8',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col pb-24 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Unified Responsive Web Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 lg:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../01-landing/LandingHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md italic leading-none text-light-on-surface">LabelLens</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">Read beyond the label</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary modules" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../04-product-analysis/ProductAnalysisDashboard.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Understand</a>
+          <a href="../09-label-transparency/LabelTransparencyReport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Verify</a>
+          <a href="../06-product-comparison/ProductComparison.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Compare</a>
+          <a href="../08-ask-labellens/AskLabelLens.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Discover</a>
+          <a href="../07-scan-history/ScanHistory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Track</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../08-ask-labellens/AskLabelLens.html" aria-label="Ask LabelLens" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+          </a>
+          <a href="../11-preferences/PreferencesSettings.html" aria-label="Language and Preferences" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">EN</span>
+          </a>
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../02-scan-experience/ScanExperience.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30 transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Scan a Product</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Editorial Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg pt-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Editorial Column -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant">
+              <span class="material-symbols-outlined text-secondary-30 text-[16px]" aria-hidden="true">auto_stories</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Food Packaging Intelligence for India</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              There’s more to your food <span class="italic text-secondary-30">than meets the eye.</span>
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Point your camera at any Indian packaged food label. LabelLens decodes every ingredient, INS additive, allergen warning, and front-of-pack claim in seconds—without guesswork or fear.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="../02-scan-experience/ScanExperience.html" data-component-id="button-hero-cta" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30 transition-colors duration-state-change shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Scan a Product</span>
+              </a>
+              <a href="../04-product-analysis/ProductAnalysisDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Sample Label</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">5</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Indian languages</p>
+              </div>
+              <div>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">400+</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">INS codes indexed</p>
+              </div>
+              <div>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">100%</p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Label-backed</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Photography + Floating Insight Cards -->
+          <div class="lg:col-span-7 relative">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant shadow-[0_20px_50px_rgba(41,33,29,0.1)] bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1e3JTC16T6B-0cnl4jU9frDRSYnUoQHx_Avw7utiVaTxHwCu-K4DwD50KP7ZgUOM0isVKqFx_3xqKUNomtNJivKOdIoI3V_IRgeK8oy2EY2-0y9MeLFYtK3W7zDgfYYZ6Hj6e0uMXnOfYdZVt3gV6a2bmzvaMP1Cb-jffGFsFx8NMA6opaEjto8GPVmqYWDVqQ-1bBij67PsNE7JhIfYsYsOZKHYI-HVPUq3bNtkBbaSSvGV8zsarbLgTRg" alt="Sunlit Indian kitchen table with ceramic bowls of oats, almonds, cardamom, and packaged food" class="w-full h-[300px] sm:h-[380px] lg:h-[460px] object-cover">
+            </div>
+
+            <!-- Floating Card 1: Ingredient Insight (Top Left) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mt-gutter-md lg:mt-0 lg:absolute lg:-left-8 lg:top-8 lg:w-72 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_14px_34px_rgba(41,33,29,0.12)] flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">INGREDIENT DECODED</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface">INS 627</span>
+              </div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Disodium Guanylate</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Savoury flavour enhancer paired with yeast extract in masala seasonings.</p>
+            </article>
+
+            <!-- Floating Card 2: Nutrition Snapshot (Bottom Left) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mt-gutter-md lg:mt-0 lg:absolute lg:left-6 lg:-bottom-6 lg:w-64 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_14px_34px_rgba(41,33,29,0.12)] flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">NUTRITION / 100G</span>
+              <div class="flex items-baseline justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Added Sugar</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">1.8 g</span>
+              </div>
+              <div class="flex items-baseline justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Dietary Fibre</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">9.4 g</span>
+              </div>
+            </article>
+
+            <!-- Floating Card 3: Claim Check (Bottom Right) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mt-gutter-md lg:mt-0 lg:absolute lg:-right-4 lg:bottom-10 lg:w-72 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-[0_14px_34px_rgba(41,33,29,0.12)] flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CLAIM CHECK</span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Supported</span>
+                </span>
+              </div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">“Made with Wholegrain Oats”</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Rolled oats (52%) appear first on the ingredient list.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Six Primary Modules -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">THE LABELLENS SYSTEM</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mt-1">
+                Six ways to read <span class="italic">every packet</span>
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              Built around the questions Indian shoppers actually ask in the aisle—from quick barcode checks to multi-side OCR analysis.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- 1. SCAN -->
+            <a href="../02-scan-experience/ScanExperience.html" class="group h-full bg-light-primary text-light-on-primary rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm hover:bg-primary-30 transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md opacity-85">SCAN</span>
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_camera</span>
+              </div>
+              <div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md mb-1">Camera-first capture</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md opacity-90">Capture front, ingredients, and nutrition panels—or scan a barcode in seconds.</p>
+              </div>
+              <div class="flex items-center gap-1.5 pt-gutter-sm border-t border-light-on-primary/20">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Open Camera</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- 2. UNDERSTAND -->
+            <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary-30">UNDERSTAND</span>
+                <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">biotech</span>
+              </div>
+              <div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-1">Ingredients &amp; nutrition</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Break down INS additives, allergens, serving sizes, and per-100g nutrition.</p>
+              </div>
+              <div class="flex items-center gap-1.5 pt-gutter-sm border-t border-light-outline-variant text-light-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">View Analysis</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- 3. VERIFY -->
+            <a href="../09-label-transparency/LabelTransparencyReport.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary-30">VERIFY</span>
+                <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">fact_check</span>
+              </div>
+              <div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-1">Check claims against evidence</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Spot missing disclosures, OCR uncertainty, and front-of-pack claim gaps.</p>
+              </div>
+              <div class="flex items-center gap-1.5 pt-gutter-sm border-t border-light-outline-variant text-light-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Inspect Report</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- 4. COMPARE -->
+            <a href="../06-product-comparison/ProductComparison.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary-30">COMPARE</span>
+                <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">compare_arrows</span>
+              </div>
+              <div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-1">Side-by-side label view</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Line up ingredient order, sugar, allergens, and completeness without bias.</p>
+              </div>
+              <div class="flex items-center gap-1.5 pt-gutter-sm border-t border-light-outline-variant text-light-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Compare Products</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- 5. DISCOVER -->
+            <a href="../08-ask-labellens/AskLabelLens.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary-30">DISCOVER</span>
+                <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">forum</span>
+              </div>
+              <div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-1">Ask LabelLens in 5 languages</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ask in English, Hindi, Kannada, Telugu, Tamil, or Hinglish—grounded in label facts.</p>
+              </div>
+              <div class="flex items-center gap-1.5 pt-gutter-sm border-t border-light-outline-variant text-light-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Ask Assistant</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- 6. TRACK -->
+            <a href="../07-scan-history/ScanHistory.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary-30">TRACK</span>
+                <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">history</span>
+              </div>
+              <div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface mb-1">History &amp; label changes</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Save pantry staples, organize collections, and spot formulation shifts over time.</p>
+              </div>
+              <div class="flex items-center gap-1.5 pt-gutter-sm border-t border-light-outline-variant text-light-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Browse Library</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recently Scanned Products -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section">
+        <div class="flex items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">RECENTLY SCANNED</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mt-1">
+              From Indian pantry shelves
+            </h2>
+          </div>
+          <a href="../07-scan-history/ScanHistory.html" class="inline-flex items-center gap-1 text-light-primary hover:underline">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">View all scans</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV6yWpydzMtoMBsHgdJ4U56Sm0kaBEU9Gy7e0W4aPoG8Y05E-rTWOebKC6ft3HHfxRfBWfjCpYYjxdCUx99xFNA--K7v73CMJUKmM6_xPE4_H6Hu6PSQILUuZY_cDWt73zf44FWEacNWC-9EcvzirlFOXRKrnlqw-PPeH7WZkhoVhYNYqfufbyHBTDp7tvEcRT2Wr5laC-ClOsMuaxSWU5QuZnMk_XL5Wl3xKexrwM2-Brdwwl4gGAOV4ieg" alt="Saffola Masala Oats pouch and bowl" class="w-full h-44 object-cover">
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SAFFOLA • 500G</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary mt-0.5">Classic Masala Oats</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">14 ingredients</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">96% OCR</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../06-product-comparison/ProductComparison.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrClj5dA74JYl6ojjMBjAgGCGZobGsS0XIge3oHsXPZj-dWP3iZAPvi7pc1KesPY_z2Br7v7HgO2pJvbt7-Z5JvVHWZRxwopvt1JSTeQOIWPNysy2hdE4VFf6PPjcM_R5exKFwwNwJowTkdC5wnSmhX5oaAVZ3Ipf_XvKo1454kkBuTfGSUisLxwZRdbbmXsd23qXY-nXf4rCoU_huPkrztN4Mml1giswHPFLMg_1Ms49vNKk-_J2mnkW6rUbw-djWqS" alt="Ragi Millet Digestive Biscuits box" class="w-full h-44 object-cover">
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SLURRP FARM • 150G</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary mt-0.5">Ragi Millet Biscuits</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">9 ingredients</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">98% OCR</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../09-label-transparency/LabelTransparencyReport.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOlgu5McUukBSb8xqFCKFPNGDZ-h_EDAtPElgRpJXLHonxzb-axAaz5HBknt1AwA-tvlfxipXGtl8BX67Xz2i4HU0KkfKzcAp9ADs_JBe591NsiKdjSuYk5BZzfLX3zyvuG8QgEJ5SFPWB9iqFAPM64lOZt2EgbKu2BZ1Csgobu-cyInP3t5ajqkfECBtGGc0ySj3Qk_gemEwtZOMXdaLMIDK7rxYz0KS4Oq2io6-oQgTjZ1hULRzmijC5eZkkfw" alt="Roasted Almond Butter glass jar" class="w-full h-44 object-cover">
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">THE WHOLE TRUTH • 325G</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary mt-0.5">Roasted Almond Butter</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">2 ingredients</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">99% OCR</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="../10-label-change-tracker/LabelChangeTracker.html" class="group h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAC4R9By_sUbBBdf7jUg02_Z9GCUJXGUwAzsw87AMK-l2824-L7sgIi4RqSydbAuprf8W9i92Ci-ovJZdWhhCVNWnYLNfjbTcORkboLfA_nsJ_vFZQfKLBFUxqfr886QONRODfuHXgmq0-s0j3jC8RqeZM0Pcyod36V8Mjv3TN2RWtwpgWtZM5KVrS9_hxY5jsn9zYUVYnQ7TxrkLOU2RSGY21dQjtwJ03rt0UXoHVJhy_WTL72_VSplAVxgxI" alt="Alphonso Mango Beverage pack" class="w-full h-44 object-cover">
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">PAPER BOAT • 200ML</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary mt-0.5">Aamras Mango Drink</h3>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">1 label update</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">94% OCR</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          LabelLens — Read beyond the label. Label intelligence grounded in FSSAI &amp; Codex standards.
+        </p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../08-ask-labellens/AskLabelLens.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Ask LabelLens</a>
+          <a href="../11-preferences/PreferencesSettings.html" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary">Preferences</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5">
+      <div class="max-w-md mx-auto grid grid-cols-5 items-center text-center">
+        <a href="../01-landing/LandingHome.html" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-light-primary font-bold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Analysis</span>
+        </a>
+        <a href="../02-scan-experience/ScanExperience.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="w-10 h-10 -mt-4 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-md">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Scan</span>
+        </a>
+        <a href="../06-product-comparison/ProductComparison.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">compare_arrows</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Compare</span>
+        </a>
+        <a href="../07-scan-history/ScanHistory.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Track</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

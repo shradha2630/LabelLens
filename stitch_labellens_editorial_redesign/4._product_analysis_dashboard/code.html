@@ -1,0 +1,537 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Analysis Dashboard — LabelLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F4EBDD',
+        'deep-espresso': '#29211D',
+        'muted-olive': '#69734E',
+        'forest-green': '#244B38',
+        'terracotta': '#C76E45',
+        'soft-beige': '#E7D7C3',
+        'off-white': '#FFFDF8',
+        'primary-30': '#274E3B',
+        'primary-90': '#C1EDD2',
+        'primary-95': '#CFFBE0',
+        'secondary-30': '#78310C',
+        'secondary-90': '#FFDBCD',
+        'secondary-95': '#FFEDE7',
+        'tertiary-90': '#DDE8BA',
+        'tertiary-95': '#EBF6C8',
+        'neutral-30': '#4F4540',
+        'neutral-40': '#675C57',
+        'neutral-50': '#80756F',
+        'neutral-80': '#D2C4BD',
+        'light-primary': '#244B38',
+        'light-on-primary': '#FFFDF8',
+        'light-primary-container': '#C1EDD2',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#C76E45',
+        'light-on-secondary': '#251D1A',
+        'light-secondary-container': '#FFDBCD',
+        'light-on-secondary-container': '#360F00',
+        'light-tertiary': '#69734E',
+        'light-on-tertiary': '#FFFDF8',
+        'light-tertiary-container': '#DDE8BA',
+        'light-on-tertiary-container': '#161E03',
+        'light-surface': '#F4EBDD',
+        'light-surface-dim': '#E7D7C3',
+        'light-surface-bright': '#FFFDF8',
+        'light-surface-container-lowest': '#FFFDF8',
+        'light-surface-container-low': '#F9F3E8',
+        'light-surface-container': '#E7D7C3',
+        'light-surface-container-high': '#DFCBB3',
+        'light-on-surface': '#29211D',
+        'light-surface-variant': '#E7D7C3',
+        'light-on-surface-variant': '#4F4540',
+        'light-outline': '#80756F',
+        'light-outline-variant': '#D2C4BD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFDF8',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col pb-24 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Unified Responsive Web Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 lg:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../01-landing/LandingHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md italic leading-none text-light-on-surface">LabelLens</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">Read beyond the label</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary modules" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../04-product-analysis/ProductAnalysisDashboard.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Understand</a>
+          <a href="../09-label-transparency/LabelTransparencyReport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Verify</a>
+          <a href="../06-product-comparison/ProductComparison.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Compare</a>
+          <a href="../08-ask-labellens/AskLabelLens.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Discover</a>
+          <a href="../07-scan-history/ScanHistory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Track</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../08-ask-labellens/AskLabelLens.html" aria-label="Ask LabelLens" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+          </a>
+          <a href="../11-preferences/PreferencesSettings.html" aria-label="Language and Preferences" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">EN</span>
+          </a>
+          <a href="../02-scan-experience/ScanExperience.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30 transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Scan a Product</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Editorial Product Header -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-[0_12px_32px_rgba(41,33,29,0.06)]">
+        <div class="lg:col-span-4 rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV6yWpydzMtoMBsHgdJ4U56Sm0kaBEU9Gy7e0W4aPoG8Y05E-rTWOebKC6ft3HHfxRfBWfjCpYYjxdCUx99xFNA--K7v73CMJUKmM6_xPE4_H6Hu6PSQILUuZY_cDWt73zf44FWEacNWC-9EcvzirlFOXRKrnlqw-PPeH7WZkhoVhYNYqfufbyHBTDp7tvEcRT2Wr5laC-ClOsMuaxSWU5QuZnMk_XL5Wl3xKexrwM2-Brdwwl4gGAOV4ieg" alt="Saffola Classic Masala Oats 500g pack" class="w-full h-64 object-cover">
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface">SAFFOLA • MARICO LTD</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container">OCR 96% Clear</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">2 fields uncertain</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <a href="../06-product-comparison/ProductComparison.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">compare_arrows</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Compare</span>
+              </a>
+              <a href="../08-ask-labellens/AskLabelLens.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Ask LabelLens</span>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+              Classic Masala Oats <span class="italic text-light-on-surface-variant">(500g Pouch)</span>
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant mt-1">
+              Savoury ready-to-cook oat blend • Scanned 09 Dec 2026 • FSSAI Lic. No. 10013022001897
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+            <div>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SERVING SIZE</p>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">38 g</p>
+            </div>
+            <div>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">ENERGY / 100G</p>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">378 kcal</p>
+            </div>
+            <div>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">ADDED SUGAR</p>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">1.8 g</p>
+            </div>
+            <div>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MRP (INCL. TAXES)</p>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">₹199.00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tabbed Analysis Workspace -->
+      <section data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="Product analysis tabs" class="inline-flex flex-wrap items-center gap-gutter-xs p-1.5 rounded-2xl sm:rounded-full bg-light-surface-container border border-light-outline-variant self-start">
+          <button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" tabindex="0" class="tab-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+          </button>
+          <button role="tab" id="tab-ingredients" aria-selected="false" aria-controls="panel-ingredients" tabindex="-1" class="tab-btn px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Ingredients</span>
+          </button>
+          <button role="tab" id="tab-allergens" aria-selected="false" aria-controls="panel-allergens" tabindex="-1" class="tab-btn px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Allergens</span>
+          </button>
+          <button role="tab" id="tab-nutrition" aria-selected="false" aria-controls="panel-nutrition" tabindex="-1" class="tab-btn px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Nutrition</span>
+          </button>
+          <button role="tab" id="tab-verify" aria-selected="false" aria-controls="panel-verify" tabindex="-1" class="tab-btn px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Verify</span>
+          </button>
+          <button role="tab" id="tab-packaging" aria-selected="false" aria-controls="panel-packaging" tabindex="-1" class="tab-btn px-gutter-md py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Packaging</span>
+          </button>
+        </div>
+
+        <!-- PANEL 1: OVERVIEW -->
+        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0" class="tab-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Extracted Label Summary</h2>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">14 Ingredients • 2 INS Codes</span>
+              </div>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+                Rolled oats (52.4%) and millet flakes (18.0%) form the majority of the dry mix. Seasoning relies on dehydrated onion, tomato powder, iodised salt, and two savoury flavour enhancers (INS 627 &amp; INS 631).
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DECLARED ALLERGEN</span>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Contains Oats (Gluten)</p>
+                </div>
+                <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">MAY CONTAIN WARNING</span>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface mt-1">Wheat, Soy, Milk Solids</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- OCR Readability & Uncertainty Card -->
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">OCR Readability &amp; Uncertainty</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">2 uncertain fields</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Most of the back panel was captured clearly (96% confidence). Minor fold glare affected two values:
+              </p>
+              <ul class="flex flex-col gap-2 pt-gutter-xs">
+                <li class="flex flex-wrap items-center justify-between gap-1 p-2.5 rounded-lg bg-light-surface-container-low">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Vitamin B1 / Thiamine (% RDA)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">71% confidence • Retake suggested</span>
+                </li>
+                <li class="flex flex-wrap items-center justify-between gap-1 p-2.5 rounded-lg bg-light-surface-container-low">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Batch Code (stamped near seam)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">68% confidence • Partially creased</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Right Column: Nutrition Snapshot & Claim Highlight -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Per 38g Serving</h2>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">~13 servings / pack</span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div>
+                  <div class="flex justify-between text-body-md mb-1">
+                    <span data-design-text-token="body-md">Energy</span>
+                    <span data-design-text-token="mono-md" class="font-mono tabular-nums">144 kcal</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-full bg-light-primary rounded-full" style="width: 38%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-body-md mb-1">
+                    <span data-design-text-token="body-md">Protein</span>
+                    <span data-design-text-token="mono-md" class="font-mono tabular-nums">4.6 g</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-full bg-light-tertiary rounded-full" style="width: 46%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-body-md mb-1">
+                    <span data-design-text-token="body-md">Total Sugar (Added: 0.7 g)</span>
+                    <span data-design-text-token="mono-md" class="font-mono tabular-nums">1.4 g</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-full bg-terracotta rounded-full" style="width: 14%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-body-md mb-1">
+                    <span data-design-text-token="body-md">Sodium</span>
+                    <span data-design-text-token="mono-md" class="font-mono tabular-nums">410 mg</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                    <div class="h-full bg-terracotta rounded-full" style="width: 58%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Top Claim Check</h3>
+                <a href="../09-label-transparency/LabelTransparencyReport.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Full report</a>
+              </div>
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">“High in Fibre”</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Supported</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">9.4g dietary fibre per 100g exceeds FSSAI&#39;s 6g/100g threshold.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- PANEL 2: INGREDIENTS -->
+        <div role="tabpanel" id="panel-ingredients" aria-labelledby="tab-ingredients" tabindex="0" hidden class="tab-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Ingredient List &amp; Additive Decoder</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Ordered by descending weight</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+            <a href="../05-ingredient-detail/IngredientDetail.html" class="p-gutter-md rounded-xl border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1. Rolled Oats (52.4%)</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Whole grain</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Primary cereal base; natural source of beta-glucan fibre.</p>
+            </a>
+            <a href="../05-ingredient-detail/IngredientDetail.html" class="p-gutter-md rounded-xl border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">2. Jowar &amp; Ragi Flakes (18%)</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Millet blend</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Steamed sorghum and finger millet flakes for texture.</p>
+            </a>
+            <a href="../05-ingredient-detail/IngredientDetail.html" class="p-gutter-md rounded-xl border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">9. Disodium Guanylate</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">INS 627</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Flavour enhancer used to amplify savoury spice notes.</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- PANEL 3: ALLERGENS -->
+        <div role="tabpanel" id="panel-allergens" aria-labelledby="tab-allergens" tabindex="0" hidden class="tab-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">DECLARED IN INGREDIENTS</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Oats (Cereals containing Gluten)</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Explicitly bolded in the ingredient declaration as required under FSSAI Labelling &amp; Display Regulations.</p>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">ADVISORY / MAY CONTAIN</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Wheat, Soy &amp; Milk Solids</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Processed in a facility that also handles wheat, soy, and dairy ingredients. Shown separately from confirmed ingredients.</p>
+          </article>
+        </div>
+
+        <!-- PANEL 4: NUTRITION -->
+        <div role="tabpanel" id="panel-nutrition" aria-labelledby="tab-nutrition" tabindex="0" hidden class="tab-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Nutrition Facts</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Serving size: 38g dry mix (1 standard katori when cooked with 240ml water)</p>
+          </div>
+
+          <!-- Mobile Stacked Cards (< 640px) -->
+          <div class="sm:hidden flex flex-col gap-gutter-sm">
+            <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-md font-bold">Energy</span>
+              <span class="font-mono text-mono-md tabular-nums">378 kcal / 100g • 144 kcal / srv</span>
+            </div>
+            <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-md font-bold">Protein</span>
+              <span class="font-mono text-mono-md tabular-nums">12.1 g / 100g • 4.6 g / srv</span>
+            </div>
+            <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-md font-bold">Total Carbs</span>
+              <span class="font-mono text-mono-md tabular-nums">68.5 g / 100g • 26.0 g / srv</span>
+            </div>
+            <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-md font-bold">Total / Added Sugar</span>
+              <span class="font-mono text-mono-md tabular-nums">3.7 g (1.8 g added) / 100g</span>
+            </div>
+            <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-md font-bold">Dietary Fibre</span>
+              <span class="font-mono text-mono-md tabular-nums">9.4 g / 100g • 3.6 g / srv</span>
+            </div>
+            <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-md font-bold">Sodium</span>
+              <span class="font-mono text-mono-md tabular-nums">1079 mg / 100g • 410 mg / srv</span>
+            </div>
+          </div>
+
+          <!-- Tablet & Desktop Table (>= 640px) -->
+          <div class="hidden sm:block overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant text-light-on-surface-variant">
+                  <th class="py-2.5 font-label text-label-md">Nutrient</th>
+                  <th class="py-2.5 font-label text-label-md text-right">Per 100g</th>
+                  <th class="py-2.5 font-label text-label-md text-right">Per 38g Serving</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr><td class="py-2.5 text-body-md">Energy</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">378 kcal</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">144 kcal</td></tr>
+                <tr><td class="py-2.5 text-body-md">Protein</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">12.1 g</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">4.6 g</td></tr>
+                <tr><td class="py-2.5 text-body-md">Total Carbohydrates</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">68.5 g</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">26.0 g</td></tr>
+                <tr><td class="py-2.5 text-body-md">Total Sugars</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">3.7 g</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">1.4 g</td></tr>
+                <tr><td class="py-2.5 text-body-md pl-4 text-light-on-surface-variant">of which Added Sugars</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">1.8 g</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">0.7 g</td></tr>
+                <tr><td class="py-2.5 text-body-md">Dietary Fibre</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">9.4 g</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">3.6 g</td></tr>
+                <tr><td class="py-2.5 text-body-md">Sodium</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">1079 mg</td><td class="py-2.5 font-mono text-mono-md text-right tabular-nums">410 mg</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- PANEL 5: VERIFY -->
+        <div role="tabpanel" id="panel-verify" aria-labelledby="tab-verify" tabindex="0" hidden class="tab-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Claim Verification Summary</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">3 of 4 front-of-pack claims are directly supported by back-panel data. 1 claim needs further verification.</p>
+          </div>
+          <a href="../09-label-transparency/LabelTransparencyReport.html" class="px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shrink-0 self-start sm:self-auto">Open Full Report</a>
+        </div>
+
+        <!-- PANEL 6: PACKAGING -->
+        <div role="tabpanel" id="panel-packaging" aria-labelledby="tab-packaging" tabindex="0" hidden class="tab-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div><p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MFG DATE</p><p data-design-text-token="title-md" class="font-title text-title-md mt-1">18 Oct 2026</p></div>
+          <div><p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">USE BY / EXPIRY</p><p data-design-text-token="title-md" class="font-title text-title-md mt-1">17 Jul 2027</p></div>
+          <div><p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">STORAGE</p><p data-design-text-token="title-md" class="font-title text-title-md mt-1">Cool, dry airtight jar</p></div>
+          <div><p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MRP (INCL. OF ALL TAXES)</p><p data-design-text-token="title-md" class="font-title text-title-md mt-1 tabular-nums">₹199.00 (500g)</p></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5">
+      <div class="max-w-md mx-auto grid grid-cols-5 items-center text-center">
+        <a href="../01-landing/LandingHome.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../04-product-analysis/ProductAnalysisDashboard.html" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-light-primary font-bold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Analysis</span>
+        </a>
+        <a href="../02-scan-experience/ScanExperience.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="w-10 h-10 -mt-4 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-md">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Scan</span>
+        </a>
+        <a href="../06-product-comparison/ProductComparison.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">compare_arrows</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Compare</span>
+        </a>
+        <a href="../07-scan-history/ScanHistory.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Track</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.tab-btn');
+      const panels = document.querySelectorAll('.tab-panel');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => {
+            t.setAttribute('aria-selected', 'false');
+            t.setAttribute('tabindex', '-1');
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('text-light-on-surface-variant');
+          });
+          panels.forEach((p) => p.setAttribute('hidden', ''));
+
+          tab.setAttribute('aria-selected', 'true');
+          tab.setAttribute('tabindex', '0');
+          tab.classList.add('bg-light-primary', 'text-light-on-primary');
+          tab.classList.remove('text-light-on-surface-variant');
+
+          const target = document.getElementById(tab.getAttribute('aria-controls'));
+          if (target) target.removeAttribute('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

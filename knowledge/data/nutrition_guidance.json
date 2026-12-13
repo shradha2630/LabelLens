@@ -1,0 +1,277 @@
+[
+  {
+    "id": "nutrition_energy",
+    "kind": "nutrient",
+    "canonical_name": "Energy",
+    "recognized_label_names": ["Energy (kcal)"],
+    "aliases": [],
+    "explanation": "A kilocalorie (kcal) is a unit used to express food energy. This row reports the energy value stated on the nutrition panel.",
+    "what_label_value_tells": "The printed value is the energy declared for this row's stated basis. Preserve the kcal unit and keep the basis attached to the value.",
+    "interpretation_limits": [
+      "Do not compare values from different serving bases as though they were the same quantity.",
+      "This label value is not an individual's daily energy requirement.",
+      "This label value alone does not determine whether a product is healthy or unhealthy."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "Overview",
+        "scope": "General context on dietary energy balance; not a product-specific value or an individual's energy requirement."
+      }
+    ],
+    "verification_status": "WHO overview reviewed for general context; ICMR label-reading passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "nutrition_protein",
+    "kind": "nutrient",
+    "canonical_name": "Protein",
+    "recognized_label_names": ["Protein (g)", "Proteins (g)"],
+    "aliases": ["Proteins"],
+    "explanation": "Proteins are made from amino acids and contribute to structural parts of the body and functional molecules such as enzymes and hormones.",
+    "what_label_value_tells": "The row reports the protein amount declared for its stated basis. Preserve the printed value, unit, and basis; it is not an assessment of an individual's protein needs.",
+    "interpretation_limits": [
+      "The label amount is not a personalised dietary target or assessment.",
+      "Do not derive a missing value from another serving basis."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "WHO guidance on healthy diets — Protein",
+        "scope": "General description of protein's structural and functional roles; not a product-specific or personalised assessment."
+      }
+    ],
+    "verification_status": "WHO protein section reviewed for general context; ICMR label-reading passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "nutrition_carbohydrate",
+    "kind": "nutrient",
+    "canonical_name": "Carbohydrate",
+    "recognized_label_names": ["Carbohydrate (g)", "Total Carbohydrates (g)"],
+    "aliases": ["Total Carbohydrates"],
+    "explanation": "Carbohydrates include simple forms such as sugars and complex forms such as starches. WHO describes carbohydrates as a primary source of dietary energy.",
+    "what_label_value_tells": "The total-carbohydrate row reports its own declared value and basis. Read any separate sugar rows independently; they are not replacements for the total-carbohydrate row.",
+    "interpretation_limits": [
+      "A carbohydrate value does not replace separately declared sugar values.",
+      "Do not calculate a missing carbohydrate or sugar value from other rows."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "WHO guidance on healthy diets — Carbohydrates",
+        "scope": "General statement on carbohydrate as a dietary energy source; not a product-specific interpretation."
+      }
+    ],
+    "verification_status": "WHO carbohydrate section reviewed for general context; ICMR label-reading passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "nutrition_total_sugars",
+    "kind": "nutrient",
+    "canonical_name": "Total Sugars",
+    "recognized_label_names": ["Total Sugars (g)", "Total Sugar (g)"],
+    "aliases": ["Total Sugar"],
+    "explanation": "This entry describes the package's declared total-sugars field; it does not supply a breakdown of the sugars in a specific product.",
+    "general_explanation": "FSSAI defines sugars as all monosaccharides and disaccharides. In that label framework, total sugars covers those sugars in the food, while added sugars identifies monosaccharides and disaccharides added to foods and beverages. The concepts are related, but their printed amounts must not be inferred from the ingredient list or compared across different serving bases.",
+    "what_label_value_tells": "The printed amount belongs to the total-sugars row and its stated basis. Keep its unit and label wording intact.",
+    "interpretation_limits": [
+      "Do not infer the amount from the ingredient list.",
+      "Keep this value distinct from added sugars and from values reported on another serving basis.",
+      "WHO free sugars is a separate concept and must not be treated as identical to this total-sugars field."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "WHO guidance on healthy diets — Sugars",
+        "scope": "Defines WHO free sugars; this definition is not a product-specific total-sugars breakdown."
+      },
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "section_or_page": "Compendium Version VIII (09.09.2025), Regulation 5(3)(a)(i)–(ii), p. 9",
+        "scope": "Definitions of sugars and added sugars used for general explanation; excludes future-effective Version IX provisions."
+      }
+    ],
+    "verification_status": "General definitions checked against FSSAI Compendium Version VIII; WHO free-sugars guidance is a separate concept. ICMR label-reading passage not independently retrieved.",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "nutrition_added_sugars",
+    "kind": "nutrient",
+    "canonical_name": "Added Sugars",
+    "recognized_label_names": ["Added Sugars (g)", "Added Sugar (g)"],
+    "aliases": ["Added Sugar"],
+    "explanation": "This entry describes the package's declared added-sugars field for its stated basis.",
+    "general_explanation": "FSSAI defines added sugars as monosaccharides and disaccharides added to foods and beverages. This is the added portion of sugars, while total sugars covers all monosaccharides and disaccharides in the food. Do not infer either printed amount from an ingredient list or compare values reported on different serving bases.",
+    "what_label_value_tells": "Use the printed amount, unit, wording, and serving basis exactly as shown.",
+    "interpretation_limits": [
+      "Do not infer or calculate added sugars from the ingredient list or total sugars row.",
+      "Added sugars on a label are not automatically identical to WHO free sugars; WHO's definition also includes certain sugars naturally present in honey, syrups, and fruit juices.",
+      "This value is label information, not personalised dietary advice."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "WHO guidance on healthy diets — Sugars",
+        "scope": "Defines WHO free sugars; it is a distinct concept from the package's added-sugars field."
+      },
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "section_or_page": "Compendium Version VIII (09.09.2025), Regulation 5(3)(a)(i)–(ii), p. 9",
+        "scope": "Definitions of sugars and added sugars used for general explanation; excludes future-effective Version IX provisions."
+      }
+    ],
+    "verification_status": "General definitions checked against FSSAI Compendium Version VIII; WHO free-sugars guidance is a separate concept. ICMR label-reading passage not independently retrieved.",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "nutrition_total_fat",
+    "kind": "nutrient",
+    "canonical_name": "Total Fat",
+    "recognized_label_names": ["Total Fat (g)"],
+    "aliases": [],
+    "explanation": "Fat is an energy-yielding nutrient with essential roles in normal cell function. This row reports total fat, not the amounts of individual fat types.",
+    "what_label_value_tells": "The printed total-fat amount applies to this row's stated basis. Keep it separate from saturated-fat or trans-fat rows, if those are present.",
+    "interpretation_limits": [
+      "A total fat value does not provide missing values for saturated or trans fat.",
+      "Do not infer a product-level health classification from this row alone."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "WHO guidance on healthy diets — Fats",
+        "scope": "General information about fat as an essential nutrient and its role in dietary energy; not a product-specific judgement."
+      }
+    ],
+    "verification_status": "WHO fats section reviewed for general context; ICMR label-reading passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "nutrition_sodium",
+    "kind": "nutrient",
+    "canonical_name": "Sodium",
+    "recognized_label_names": ["Sodium (mg)"],
+    "aliases": [],
+    "explanation": "Sodium is an essential mineral. Salt contains sodium, but a sodium value and a salt quantity are different measurements.",
+    "general_explanation": "Sodium is an essential mineral. Salt contains sodium, but a sodium value and a salt quantity are different measurements; do not convert or treat the two label values as interchangeable.",
+    "what_label_value_tells": "This row reports the sodium amount in its printed unit and stated basis. Do not equate milligrams of sodium with grams of salt.",
+    "interpretation_limits": [
+      "Do not calculate missing sodium from a salt ingredient or another serving basis.",
+      "The label value is not a personalised dietary target or medical recommendation."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General guidance for reading nutrition information on food labels; not individual dietary advice."
+      },
+      {
+        "source_id": "who_healthy_diet_guidance",
+        "section_or_page": "WHO guidance on healthy diets — Salt/sodium and potassium",
+        "scope": "General distinction between sodium and salt in dietary guidance; no conversion or product-specific assessment is made here."
+      }
+    ],
+    "verification_status": "WHO salt/sodium section reviewed for general distinction; ICMR label-reading passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": "2026-12-12"
+  },
+  {
+    "id": "serving_size_guidance",
+    "kind": "label_guidance",
+    "canonical_name": "Serving size",
+    "recognized_label_names": [],
+    "aliases": [],
+    "supported_fields": ["nutrition.serving_size", "nutrition.servings_per_pack"],
+    "explanation": "Serving size is the quantity the package states for one serving; servings per pack is the package's stated count or wording.",
+    "what_label_value_tells": "These printed fields describe the serving basis used by the package. Preserve the exact quantity, unit, and wording.",
+    "interpretation_limits": [
+      "A stated serving size is not a recommendation for how much an individual should eat.",
+      "Do not assume the package's serving count or serving size when it is missing or unclear."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General label-reading context for serving information; not individual dietary advice."
+      }
+    ],
+    "verification_status": "ICMR page range is referenced in the registry; passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": null
+  },
+  {
+    "id": "nutrition_basis_guidance",
+    "kind": "label_guidance",
+    "canonical_name": "Per-100g and per-serving declarations",
+    "recognized_label_names": [],
+    "aliases": [],
+    "supported_fields": ["nutrition.per_100g", "nutrition.per_serving"],
+    "explanation": "Per-100g and per-serving values use different bases: one refers to 100 g of product and the other to the serving basis stated on the package.",
+    "what_label_value_tells": "Each value describes only its own declared basis. Keep the two groups separate when displaying or comparing label values.",
+    "interpretation_limits": [
+      "Do not convert one basis into another or fill a missing group unless a separately reviewed calculation feature is approved.",
+      "A per-serving value depends on the package's stated serving size; preserve the printed units."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General label-reading context for interpreting declared bases; not individual dietary advice."
+      }
+    ],
+    "verification_status": "ICMR page range is referenced in the registry; passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": null
+  },
+  {
+    "id": "percent_rda_guidance",
+    "kind": "label_guidance",
+    "canonical_name": "Percent RDA",
+    "recognized_label_names": [],
+    "aliases": [],
+    "supported_fields": ["nutrition.percent_rda"],
+    "explanation": "Percent RDA is the percentage printed by the package against the reference intake basis stated for that label.",
+    "what_label_value_tells": "It describes the package's stated population-reference comparison for its declared serving basis, if that basis is specified.",
+    "interpretation_limits": [
+      "It is population-reference information, not an individual's requirement, target, or medical recommendation.",
+      "Do not calculate a missing percentage or infer its reference basis when the label does not state it.",
+      "Do not use percent RDA alone to classify a product as healthy or unhealthy."
+    ],
+    "source_references": [
+      {
+        "source_id": "icmr_nin_dietary_guidelines_indians_2024",
+        "section_or_page": "Food-label reading discussion, pp. 106–110",
+        "scope": "General context for reading population-reference information on labels; not personalised advice."
+      }
+    ],
+    "verification_status": "ICMR page range is referenced in the registry; passage not independently retrieved (registered PDF URL returned 404 during this task)",
+    "reviewed_on": null
+  }
+]

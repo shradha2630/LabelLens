@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 980" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="120" y1="40" x2="1100" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9DDCC"/>
+      <stop offset=".58" stop-color="#ECE8DE"/>
+      <stop offset="1" stop-color="#D6C8B1"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="332" y1="460" x2="1030" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#D6CFC1"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="90" y1="125" x2="485" y2="684" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#E8DDC9"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="370" y1="273" x2="562" y2="445" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8AA45F"/>
+      <stop offset="1" stop-color="#39562B"/>
+    </linearGradient>
+    <linearGradient id="tomato" x1="780" y1="418" x2="879" y2="532" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E78655"/>
+      <stop offset="1" stop-color="#A94228"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="20"/>
+      <feOffset dy="22"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="salad"><ellipse cx="734" cy="474" rx="333" ry="224"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="980" rx="62" fill="url(#backdrop)"/>
+  <circle cx="1000" cy="146" r="210" fill="#F4F0E7" fill-opacity=".34"/>
+  <circle cx="155" cy="840" r="235" fill="#9EAB7A" fill-opacity=".14"/>
+  <path d="M45 745c176-55 268-50 421-2 183 57 409 61 688-11v248H45V745Z" fill="#CFC8B7" fill-opacity=".38"/>
+
+  <!-- Unbranded package with label lines, so the scene signals label reading without inventing a product. -->
+  <g filter="url(#soft-shadow)" transform="rotate(-8 288 391)">
+    <path d="m154 136 276-23 33 75 21 468-316 25-23-448 9-97Z" fill="url(#paper)" stroke="#BEB39F" stroke-width="4"/>
+    <path d="m154 136 276-23 8 63-285 21 1-61Z" fill="#C15935"/>
+    <path d="m168 221 284-22 17 414-295 21-6-413Z" fill="#F8F5EC" stroke="#D5CBB9" stroke-width="2"/>
+    <rect x="193" y="254" width="142" height="12" rx="6" fill="#9F927F"/>
+    <rect x="193" y="281" width="205" height="7" rx="3.5" fill="#D1C1A7"/>
+    <rect x="193" y="298" width="180" height="7" rx="3.5" fill="#D1C1A7"/>
+    <rect x="193" y="315" width="193" height="7" rx="3.5" fill="#D1C1A7"/>
+    <rect x="193" y="349" width="215" height="2" fill="#BEB39F"/>
+    <rect x="193" y="365" width="101" height="10" rx="5" fill="#655841"/>
+    <g fill="#A99D8C">
+      <rect x="193" y="387" width="188" height="5" rx="2.5"/><rect x="193" y="402" width="211" height="5" rx="2.5"/>
+      <rect x="193" y="417" width="174" height="5" rx="2.5"/><rect x="193" y="432" width="202" height="5" rx="2.5"/>
+      <rect x="193" y="447" width="193" height="5" rx="2.5"/><rect x="193" y="462" width="155" height="5" rx="2.5"/>
+    </g>
+    <rect x="193" y="493" width="213" height="111" rx="8" fill="#E9E5DA" stroke="#C8BDAA" stroke-width="2"/>
+    <path d="M193 520h213M193 548h213M193 576h213M276 493v111" stroke="#C8BDAA" stroke-width="2"/>
+    <path d="M210 508h50m-50 28h50m-50 28h50m-50 28h50" stroke="#655841" stroke-width="5" stroke-linecap="round"/>
+    <path d="M294 508h96m-96 28h83m-83 28h93m-93 28h70" stroke="#A99D8C" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Ceramic bowl and a fresh, richly colored meal illustration. -->
+  <g filter="url(#shadow)">
+    <ellipse cx="735" cy="722" rx="389" ry="135" fill="#B4A994" fill-opacity=".46"/>
+    <path d="M365 465c31 224 148 359 366 359 220 0 341-133 373-359H365Z" fill="url(#bowl)" stroke="#C7BDAE" stroke-width="7"/>
+    <ellipse cx="734" cy="475" rx="363" ry="251" fill="#F8F6EF" stroke="#C5BBA9" stroke-width="9"/>
+    <ellipse cx="734" cy="474" rx="336" ry="228" fill="#D9D8C4"/>
+  </g>
+  <g clip-path="url(#salad)">
+    <rect x="390" y="247" width="700" height="480" fill="#D9D8C4"/>
+    <path d="M432 442c-37-60-11-116 48-110-6-71 51-96 83-48 34-57 97-35 82 21 69-20 103 36 52 77 62 43 24 105-31 91-16 65-92 77-111 15-49 53-111 16-88-33-66 5-87-55-35-90Z" fill="url(#leaf)"/>
+    <path d="M474 393c30-13 59-37 82-70m-41 73c26-9 57-11 92-5m-76 34c27-10 59-14 95-10m-80 34c20-5 42-6 65-2" stroke="#BDD096" stroke-width="7" stroke-linecap="round"/>
+    <path d="M600 472c-49-65-20-130 42-119 5-72 77-91 105-30 45-48 105-16 79 40 65 5 79 70 21 95 39 61-15 113-67 76-36 59-109 45-109-21-60 22-107-30-71-78Z" fill="#6F8D47"/>
+    <path d="M625 434c41-19 77-53 103-99m-63 111c34-15 75-20 122-12m-109 48c34-14 74-20 118-14m-93 44c20-4 42-4 66 1" stroke="#B6C98B" stroke-width="7" stroke-linecap="round"/>
+    <path d="M765 314c-7 68 8 130 41 185m-36-115c23-20 43-45 59-77m-45 139c32-13 62-34 91-61" stroke="#38562B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M412 500c37-27 76-45 119-52 8 53-12 101-59 139-43-5-64-34-60-87Zm284 74c28-41 67-69 116-81 22 51 9 99-39 143-44 7-70-14-77-62Z" fill="#88A35D"/>
+    <path d="M465 506c20-17 40-29 62-37m-32 86c16-13 30-24 43-38m313 27 47-28m-31 65 29-35" stroke="#C9D4A7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M526 545c45-36 83-44 113-24 0 47-25 81-75 101-35-14-48-39-38-77Z" fill="#C15935"/>
+    <path d="M539 562c27-19 53-27 80-25m-59 62 46-31" stroke="#F0A276" stroke-width="6" stroke-linecap="round"/>
+    <path d="M837 489c44-34 84-35 118-4-4 52-33 83-86 93-35-21-45-50-32-89Z" fill="url(#tomato)"/>
+    <path d="M846 488c8-19 22-29 41-29m-5 30c4-15 13-25 28-30" stroke="#678535" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="703" cy="551" r="47" fill="#C15935"/><circle cx="689" cy="537" r="12" fill="#F8C195" fill-opacity=".78"/>
+    <circle cx="929" cy="386" r="34" fill="#D3A34F"/><circle cx="919" cy="376" r="9" fill="#F1D391" fill-opacity=".8"/>
+    <circle cx="490" cy="337" r="30" fill="#D3A34F"/><circle cx="481" cy="329" r="8" fill="#F1D391" fill-opacity=".8"/>
+    <path d="M759 623c25-40 58-59 98-56 19 40 8 77-34 110-38 0-59-18-64-54Z" fill="#E78A56"/>
+    <path d="m772 636 59-43m-42 66 47-37" stroke="#F7C59F" stroke-width="6" stroke-linecap="round"/>
+    <path d="M442 610c43-37 81-39 114-6-4 44-29 72-75 82-34-18-47-44-39-76Z" fill="#7B964D"/>
+    <path d="M468 622c20-12 40-20 62-23m-40 47 39-22" stroke="#C7D39C" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="611" cy="355" r="16" fill="#E8E2CF"/><circle cx="647" cy="376" r="13" fill="#F2EBDD"/><circle cx="889" cy="588" r="17" fill="#F1EADA"/>
+  </g>
+
+  <!-- A calm, graphic focus frame ties the food scene back to reading a package. -->
+  <g opacity=".92">
+    <path d="M503 237h-55v55m479-55h55v55M448 646v55h55m424-55v55h-55" stroke="#C15935" stroke-linecap="round" stroke-width="7"/>
+    <circle cx="927" cy="303" r="4" fill="#C15935"/><circle cx="945" cy="303" r="4" fill="#C15935"/><circle cx="963" cy="303" r="4" fill="#C15935"/>
+  </g>
+</svg>

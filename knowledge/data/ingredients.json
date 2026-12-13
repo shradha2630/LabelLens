@@ -1,0 +1,178 @@
+
+{
+  "refined wheat flour": {
+    "aliases": ["maida", "refined flour"],
+    "category": "Flour",
+    "description": "Refined wheat flour is flour milled from wheat after some of the bran and germ have been removed.",
+    "common_role": "Adds bulk and helps give dough structure and texture in breads, baked goods, and other foods.",
+    "label_interpretation": "The label identifies refined wheat flour. Unless a percentage or amount is printed, this name alone does not state how much is used or the nutrition composition of this product.",
+    "considerations": [
+      "Contains wheat and gluten.",
+      "Check the package's own allergen statement for its declared allergen and cross-contact wording."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_cereal_standards_chapter_2_4",
+        "scope": "FSSAI standard identity for maida (refined wheat flour), including its milling description; does not establish this product's recipe or amount."
+      },
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  },
+  "wheat flour (atta)": {
+    "aliases": ["wheat flour", "atta", "whole wheat flour"],
+    "category": "Flour",
+    "description": "FSSAI describes wheat flour (atta) as a product obtained exclusively by milling or grinding clean wheat. A generic package term can still leave the exact milling details unclear.",
+    "common_role": "Adds bulk and structure to foods such as breads and flatbreads.",
+    "label_interpretation": "This is an identity match to the FSSAI wheat flour (atta) standard. It does not state how much is used or establish the nutrition composition of this product.",
+    "considerations": [
+      "Wheat flour contains wheat; check the package's own allergen and cross-contact wording.",
+      "Do not treat this as refined wheat flour (maida) unless the label wording supports that match."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_cereal_standards_chapter_2_4",
+        "scope": "FSSAI standard identity for wheat flour (atta); not a product-specific ingredient or quantity verification."
+      }
+    ]
+  },
+  "semolina": {
+    "aliases": ["suji", "sooji", "rava"],
+    "category": "Cereal ingredient",
+    "description": "Semolina is a coarse flour or meal milled from wheat; it is commonly made from durum wheat.",
+    "common_role": "Adds texture and structure to foods such as pasta, baked goods, and prepared dishes.",
+    "label_interpretation": "The label identifies semolina. This name alone does not establish the wheat variety or the amount used unless further details are printed.",
+    "considerations": [
+      "Semolina is wheat-derived and contains gluten.",
+      "Check the package's own allergen statement for its declared allergen and cross-contact wording."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_cereal_standards_chapter_2_4",
+        "scope": "FSSAI standard identity for semolina (suji or rawa); does not establish this product's exact wheat variety or amount."
+      },
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  },
+  "coriander powder": {
+    "aliases": ["ground coriander", "dhania powder"],
+    "category": "Spice",
+    "description": "Coriander powder is made by grinding dried coriander seeds.",
+    "common_role": "Adds a warm, aromatic flavour to foods.",
+    "label_interpretation": "The label identifies coriander powder. The name alone does not state its amount or the exact blend or grade used.",
+    "considerations": [
+      "The ingredient name does not give a quantity unless a percentage or amount is also printed."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  },
+  "red chilli": {
+    "aliases": ["red chili", "chilli powder", "chili powder"],
+    "category": "Spice",
+    "description": "Red chilli is an ingredient made from red chilli peppers, often supplied ground or powdered.",
+    "common_role": "Adds heat, colour, and flavour to foods.",
+    "label_interpretation": "The label identifies red chilli. The name alone does not establish the variety, form, amount, or concentration unless further details are printed.",
+    "considerations": [
+      "The ingredient name does not give a quantity unless a percentage or amount is also printed."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  },
+  "ajwain": {
+    "aliases": ["carom seeds", "bishop's weed"],
+    "category": "Spice",
+    "description": "Ajwain is the dried fruit of the ajwain plant, commonly called a carom seed.",
+    "common_role": "Adds a distinctive, strong aroma and flavour to foods.",
+    "label_interpretation": "The label identifies ajwain. The name alone does not state its quantity or the exact form used.",
+    "considerations": [
+      "The ingredient name does not give a quantity unless a percentage or amount is also printed."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  },
+  "fenugreek seeds": {
+    "aliases": ["methi seeds", "fenugreek"],
+    "category": "Spice",
+    "description": "Fenugreek seeds are the seeds of the fenugreek plant.",
+    "common_role": "Contribute a bitter, aromatic flavour to foods and spice blends.",
+    "label_interpretation": "The label identifies fenugreek seeds. The name alone does not state their quantity or the proportion in a spice blend.",
+    "considerations": [
+      "The ingredient name does not give a quantity unless a percentage or amount is also printed."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  },
+  "salt": {
+    "aliases": ["common salt", "table salt", "sodium chloride", "edible common salt"],
+    "category": "Seasoning",
+    "description": "Food salt is usually sodium chloride.",
+    "common_role": "Adds a salty taste and can be used in food preparation and preservation.",
+    "label_interpretation": "The ingredient name shows that salt is present, but not its amount or the product's total sodium. Use the nutrition values printed on this package for those figures.",
+    "considerations": [
+      "Do not treat the ingredient-list entry as a sodium measurement; keep per-serving and per-100 g label values separate."
+    ],
+    "source_refs": [
+      {
+        "source_id": "pubchem_sodium_chloride",
+        "scope": "Chemical identity of sodium chloride and common synonyms; does not establish the composition or amount in a particular package."
+      },
+      {
+        "source_id": "fssai_salt_standards_chapter_2_9",
+        "scope": "FSSAI reference for edible common salt standards; does not establish product-specific conformity or nutrition values."
+      }
+    ]
+  },
+  "sugar": {
+    "aliases": ["sucrose", "table sugar"],
+    "category": "Sweetener",
+    "description": "Table sugar is sucrose; a label may provide more specific wording when another kind of sugar is used.",
+    "common_role": "Adds sweetness and can also affect colour and texture in food preparation.",
+    "label_interpretation": "The label identifies sugar. The ingredient name alone does not state its amount or the total and added sugar values for the product.",
+    "considerations": [
+      "Use the nutrition values printed on this package for total and added sugars; do not infer their amounts from this ingredient name."
+    ],
+    "source_refs": [
+      {
+        "source_id": "pubchem_sucrose",
+        "scope": "Chemical identity of sucrose and table-sugar synonym; a generic package entry 'sugar' is not thereby proven to be sucrose."
+      }
+    ]
+  },
+  "yeast": {
+    "aliases": ["baker's yeast", "bakers yeast"],
+    "category": "Leavening agent",
+    "description": "Yeast is a microorganism used in food preparation; baker's yeast is commonly used to ferment dough.",
+    "common_role": "Fermentation produces gas that helps dough rise and affects its texture.",
+    "label_interpretation": "The label identifies yeast. Unless more detail is printed, the name alone does not specify the type or amount used.",
+    "considerations": [
+      "The ingredient name does not give a quantity unless a percentage or amount is also printed."
+    ],
+    "source_refs": [
+      {
+        "source_id": "fssai_labelling_display_regulations_2020",
+        "scope": "General Indian label-reading context for label_interpretation only; not evidence for ingredient composition, culinary role, or product-specific permission. Check the version effective on the relevant date."
+      }
+    ]
+  }
+}

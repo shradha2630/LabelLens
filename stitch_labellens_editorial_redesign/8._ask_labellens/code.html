@@ -1,0 +1,300 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ask LabelLens — Multilingual Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F4EBDD',
+        'deep-espresso': '#29211D',
+        'muted-olive': '#69734E',
+        'forest-green': '#244B38',
+        'terracotta': '#C76E45',
+        'soft-beige': '#E7D7C3',
+        'off-white': '#FFFDF8',
+        'primary-30': '#274E3B',
+        'primary-90': '#C1EDD2',
+        'primary-95': '#CFFBE0',
+        'secondary-30': '#78310C',
+        'secondary-90': '#FFDBCD',
+        'secondary-95': '#FFEDE7',
+        'tertiary-90': '#DDE8BA',
+        'tertiary-95': '#EBF6C8',
+        'neutral-30': '#4F4540',
+        'neutral-40': '#675C57',
+        'neutral-50': '#80756F',
+        'neutral-80': '#D2C4BD',
+        'light-primary': '#244B38',
+        'light-on-primary': '#FFFDF8',
+        'light-primary-container': '#C1EDD2',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#C76E45',
+        'light-on-secondary': '#251D1A',
+        'light-secondary-container': '#FFDBCD',
+        'light-on-secondary-container': '#360F00',
+        'light-tertiary': '#69734E',
+        'light-on-tertiary': '#FFFDF8',
+        'light-tertiary-container': '#DDE8BA',
+        'light-on-tertiary-container': '#161E03',
+        'light-surface': '#F4EBDD',
+        'light-surface-dim': '#E7D7C3',
+        'light-surface-bright': '#FFFDF8',
+        'light-surface-container-lowest': '#FFFDF8',
+        'light-surface-container-low': '#F9F3E8',
+        'light-surface-container': '#E7D7C3',
+        'light-surface-container-high': '#DFCBB3',
+        'light-on-surface': '#29211D',
+        'light-surface-variant': '#E7D7C3',
+        'light-on-surface-variant': '#4F4540',
+        'light-outline': '#80756F',
+        'light-outline-variant': '#D2C4BD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFDF8',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col pb-24 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Unified Responsive Web Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 lg:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../01-landing/LandingHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md italic leading-none text-light-on-surface">LabelLens</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">Read beyond the label</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary modules" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../04-product-analysis/ProductAnalysisDashboard.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Understand</a>
+          <a href="../09-label-transparency/LabelTransparencyReport.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Verify</a>
+          <a href="../06-product-comparison/ProductComparison.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Compare</a>
+          <a href="../08-ask-labellens/AskLabelLens.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Discover</a>
+          <a href="../07-scan-history/ScanHistory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Track</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../08-ask-labellens/AskLabelLens.html" aria-current="page" aria-label="Ask LabelLens" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container border border-light-primary text-light-on-primary-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+          </a>
+          <a href="../11-preferences/PreferencesSettings.html" aria-label="Language and Preferences" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">EN / हिं</span>
+          </a>
+          <a href="../02-scan-experience/ScanExperience.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30 transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Scan a Product</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+      <!-- Left Sidebar: Active Product Context & Language Selector -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">ACTIVE PRODUCT CONTEXT</span>
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV6yWpydzMtoMBsHgdJ4U56Sm0kaBEU9Gy7e0W4aPoG8Y05E-rTWOebKC6ft3HHfxRfBWfjCpYYjxdCUx99xFNA--K7v73CMJUKmM6_xPE4_H6Hu6PSQILUuZY_cDWt73zf44FWEacNWC-9EcvzirlFOXRKrnlqw-PPeH7WZkhoVhYNYqfufbyHBTDp7tvEcRT2Wr5laC-ClOsMuaxSWU5QuZnMk_XL5Wl3xKexrwM2-Brdwwl4gGAOV4ieg" alt="Saffola Classic Masala Oats" class="w-16 h-16 rounded-lg object-cover border border-light-outline-variant shrink-0">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Saffola Masala Oats</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">500g • 14 ingredients indexed</p>
+            </div>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Answers are grounded strictly in the scanned label data and Codex/FSSAI references. Missing values are never guessed.
+          </p>
+        </article>
+
+        <!-- 5-Language Selector -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Response Language</h3>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Auto-detect ON</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-md">English</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">हिन्दी (Hindi)</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-md">ಕನ್ನಡ</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-md">తెలుగు</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant font-label text-label-md">தமிழ்</button>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Supports Hinglish and mixed-language queries. Original ingredient names, INS numbers, and nutrition units stay intact.
+          </p>
+        </article>
+      </aside>
+
+      <!-- Right Conversation Workspace -->
+      <section class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-gutter-md border-b border-light-outline-variant">
+            <div>
+              <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Ask <span class="italic text-secondary-30">LabelLens</span></h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Detected input: Hinglish • Responding in हिन्दी (with exact label terms)</p>
+            </div>
+          </div>
+
+          <!-- User Message (Hinglish) -->
+          <div class="self-end max-w-xl bg-light-primary text-light-on-primary rounded-xl px-gutter-lg py-gutter-md">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg">Isme added sugar kitna hai aur INS 627 kya hota hai?</p>
+          </div>
+
+          <!-- Structured Grounded Assistant Response (Hindi + Exact Label Data) -->
+          <article class="max-w-2xl bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">LABELLENS EVIDENCE • HI</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">From Nutrition &amp; Ingredients Panels</span>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1. Added Sugar (अतिरिक्त चीनी)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                पैकेट के लेबल के अनुसार इसमें <strong>1.8 g प्रति 100 g</strong> (और एक <strong>38 g serving में 0.7 g</strong>) <em>Added Sugars</em> हैं। कुल शर्करा (Total Sugars) <strong>3.7 g / 100 g</strong> है।
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-2 pt-gutter-sm border-t border-light-outline-variant">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">2. Disodium Guanylate (INS 627)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                <strong>INS 627 (Disodium Guanylate)</strong> एक स्वाद बढ़ाने वाला तत्व (flavour enhancer) है जो मसाला सीज़निंग के नमकीन स्वाद को उभारता है। यह सामग्री सूची में 9वें स्थान पर है।
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-gutter-xs">
+              <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-primary">Nutrition Table: 1.8g / 100g</a>
+              <a href="../05-ingredient-detail/IngredientDetail.html" class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-primary">INS 627 Profile</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Suggested Questions + Input Bar -->
+        <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface hover:border-light-primary">Does it contain wheat or gluten?</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface hover:border-light-primary">Is the “High in Fibre” claim supported?</button>
+            <button type="button" class="px-3.5 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-body-md text-light-on-surface hover:border-light-primary">Sodium per 38g serving?</button>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm p-2 rounded-full bg-light-surface-container-low border border-light-outline-variant focus-within:border-light-primary">
+            <button type="button" aria-label="Voice input" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mic</span>
+            </button>
+            <input type="text" placeholder="Ask about ingredients, allergens, or nutrition in any language..." class="flex-1 min-w-0 bg-transparent border-0 p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+            <button type="button" class="px-4 py-2 sm:px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shrink-0">Send</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5">
+      <div class="max-w-md mx-auto grid grid-cols-5 items-center text-center">
+        <a href="../01-landing/LandingHome.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Analysis</span>
+        </a>
+        <a href="../02-scan-experience/ScanExperience.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="w-10 h-10 -mt-4 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-md">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Scan</span>
+        </a>
+        <a href="../06-product-comparison/ProductComparison.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">compare_arrows</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Compare</span>
+        </a>
+        <a href="../07-scan-history/ScanHistory.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Track</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

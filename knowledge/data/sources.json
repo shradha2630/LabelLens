@@ -1,0 +1,218 @@
+[
+  {
+    "id": "fssai_labelling_display_regulations_2020",
+    "title": "Food Safety and Standards (Labelling and Display) Regulations, 2020 and amendments",
+    "publisher": "Food Safety and Standards Authority of India (FSSAI)",
+    "source_type": "Indian regulation index",
+    "official_url": "https://www.fssai.gov.in/food-law/regulations/amendments/labelling-display",
+    "publication_or_version_date": "Version IX dated 2026-12-04; latest listed amendment dated 2026-11-06; commencement 2027-07-01",
+    "applicable_region": "India",
+    "intended_use": "Reference for Indian food labelling and display requirements; distinguish currently applicable provisions from Version IX provisions commencing 2027-07-01.",
+    "limitations": [
+      "The amendment page lists six amendments; the latest is dated 2026-11-06.",
+      "Version IX is dated 2026-12-04 and states commencement on 2027-07-01; do not treat its provisions as currently applicable before that date.",
+      "For requirements before 2027-07-01, confirm the applicable earlier text and amendment commencement dates; do not mix future-effective provisions with current requirements.",
+      "This source does not verify the accuracy of an individual package or its OCR extraction."
+    ],
+    "last_reviewed": null,
+    "verification_status": "verified_by_user"
+  },
+  {
+    "id": "fssai_food_products_standards_additives_2011",
+    "title": "Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011 and amendments",
+    "publisher": "Food Safety and Standards Authority of India (FSSAI)",
+    "source_type": "Indian regulation compendium",
+    "official_url": "https://www.fssai.gov.in/food-law/regulations/compendium/food-products-standards",
+    "publication_or_version_date": "2011 (year stated in regulation title; compendium version date not provided)",
+    "applicable_region": "India",
+    "intended_use": "Reference for Indian food-product standards and food-additive provisions after checking the applicable food category, conditions, regulation text, and effective date.",
+    "limitations": [
+      "FSSAI states that the compendium is not a legal document; original Gazette notifications prevail.",
+      "Verify the applicable amendment and commencement date for the relevant provision.",
+      "Do not infer permission for a particular product without checking the applicable category and conditions of use.",
+      "This source does not verify the accuracy of an individual package or its OCR extraction."
+    ],
+    "last_reviewed": null,
+    "verification_status": "verified_by_user"
+  },
+  {
+    "id": "codex_general_standard_food_additives_gsfa",
+    "title": "Codex General Standard for Food Additives (GSFA)",
+    "publisher": "Codex Alimentarius Commission (FAO/WHO)",
+    "source_type": "International standard and database",
+    "official_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa",
+    "publication_or_version_date": "Updated through the 48th Codex Alimentarius Commission session (2025)",
+    "applicable_region": "International; not an Indian regulation",
+    "intended_use": "International reference for food-additive provisions, subject to checking the relevant food category, conditions, and current database version.",
+    "limitations": [
+      "A Codex listing is not proof of permission under Indian law.",
+      "Verify the applicable national regulations and the current database version before use.",
+      "This source does not establish that an additive was used in a particular product unless it is present in the extracted label data."
+    ],
+    "last_reviewed": null,
+    "verification_status": "verified_by_user"
+  },
+  {
+    "id": "icmr_nin_dietary_guidelines_indians_2024",
+    "title": "Dietary Guidelines for Indians, Revised Edition 2024",
+    "publisher": "Indian Council of Medical Research - National Institute of Nutrition (ICMR-NIN)",
+    "source_type": "Indian dietary guideline",
+    "official_url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf",
+    "publication_or_version_date": "Revised Edition 2024",
+    "applicable_region": "India",
+    "intended_use": "General dietary education and context for Indian audiences; not product-specific verification or an individual health assessment.",
+    "limitations": [
+      "Do not use this guidance to label an individual product healthy or unhealthy.",
+      "Do not infer a person's dietary needs or medical advice from package values.",
+      "Verify the relevant edition and section before citing a specific recommendation."
+    ],
+    "last_reviewed": null,
+    "verification_status": "verified_by_user"
+  },
+  {
+    "id": "who_healthy_diet_guidance",
+    "title": "Healthy diet",
+    "publisher": "World Health Organization (WHO)",
+    "source_type": "International public-health guidance",
+    "official_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "publication_or_version_date": "2026-01-26",
+    "applicable_region": "International educational guidance",
+    "intended_use": "General public-health education only; not product-specific verification or an individual health assessment.",
+    "limitations": [
+      "Do not use this guidance to automatically classify an individual product healthy or unhealthy.",
+      "Do not infer a person's dietary needs or medical advice from package values.",
+      "Verify the current page revision and relevant section before citing specific guidance."
+    ],
+    "last_reviewed": null,
+    "verification_status": "verified_by_user"
+  },
+  {
+    "id": "fssai_advertising_claims_regulations_2018",
+    "title": "Food Safety and Standards (Advertising and Claims) Regulations, 2018 — amendments index",
+    "publisher": "Food Safety and Standards Authority of India (FSSAI)",
+    "source_type": "Indian regulation amendments index",
+    "official_url": "https://www.fssai.gov.in/food-law/regulations/amendments/advertising-claims",
+    "publication_or_version_date": "FSSAI index lists three amendments; latest listed 2022-12-13",
+    "applicable_region": "India",
+    "intended_use": "Official starting point for manually reviewing Indian food advertising and claims requirements.",
+    "limitations": [
+      "The index is not a product-specific claim assessment or legal opinion.",
+      "Check the applicable Gazette notifications, claim category, food category, evidence, and effective dates before drawing a conclusion.",
+      "LabelLens OCR does not establish that a claim is complete, accurate, or supported by the required scientific evidence."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "Official FSSAI amendments index checked 2026-12-12; individual claim applicability not assessed"
+  },
+  {
+    "id": "fssai_cereal_standards_chapter_2_4",
+    "title": "Food Product Standards, Chapter 2.4: Cereals and Cereal Products",
+    "publisher": "Food Safety and Standards Authority of India (FSSAI)",
+    "source_type": "Indian food product standard",
+    "official_url": "https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_4_Cereals%20and%20Cereal%20products%281%29.pdf",
+    "publication_or_version_date": "FSSAI consolidated chapter; displayed version 3 dated 2024-11-04",
+    "applicable_region": "India",
+    "intended_use": "Identity and standard description for wheat flour (atta), refined wheat flour (maida), and semolina; not a product-specific verification.",
+    "limitations": [
+      "The FSSAI compendium is a reference aid and not itself a legal document; Gazette notifications prevail.",
+      "Food-standard descriptions do not establish the quantity or exact formulation in an individual product."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "Official FSSAI chapter checked 2026-12-12; current legal applicability should be checked against Gazette notifications"
+  },
+  {
+    "id": "fssai_salt_standards_chapter_2_9",
+    "title": "Food Product Standards, Chapter 2.9: Salt, Spices, Condiments and Related Products",
+    "publisher": "Food Safety and Standards Authority of India (FSSAI)",
+    "source_type": "Indian food product standard",
+    "official_url": "https://fssai.gov.in/upload/uploadfiles/files/Chapter%202_9_Salt_Spices_Condiments%20and%20related%20products.pdf",
+    "publication_or_version_date": "FSSAI consolidated chapter; displayed version 4 dated 2025-08-01",
+    "applicable_region": "India",
+    "intended_use": "Reference for the identity and standards of edible common salt and listed spice products; not a product-specific verification.",
+    "limitations": [
+      "The FSSAI compendium is a reference aid and not itself a legal document; Gazette notifications prevail.",
+      "A label term does not establish quantity, source, processing, or product-specific conformity."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "Official FSSAI chapter checked 2026-12-12; current legal applicability should be checked against Gazette notifications"
+  },
+  {
+    "id": "pubchem_sucrose",
+    "title": "PubChem Compound Summary: Sucrose (CID 5988)",
+    "publisher": "National Center for Biotechnology Information (NCBI), U.S. National Library of Medicine",
+    "source_type": "Government chemical reference database",
+    "official_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5988",
+    "publication_or_version_date": "Record accessed 2026-12-12",
+    "applicable_region": "Chemical identity reference",
+    "intended_use": "Chemical identity and synonym reference for sucrose; not proof that a package's unspecified sugar is sucrose.",
+    "limitations": [
+      "PubChem aggregates depositor and computed data; consult the cited record sections for provenance.",
+      "Do not infer a specific sugar type from a generic package term unless the label names it."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "NCBI PubChem record checked 2026-12-12; record-level data provenance varies by section"
+  },
+  {
+    "id": "pubchem_sodium_chloride",
+    "title": "PubChem Compound Summary: Sodium chloride (CID 5234)",
+    "publisher": "National Center for Biotechnology Information (NCBI), U.S. National Library of Medicine",
+    "source_type": "Government chemical reference database",
+    "official_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
+    "publication_or_version_date": "Record accessed 2026-12-12",
+    "applicable_region": "Chemical identity reference",
+    "intended_use": "Chemical identity and synonym reference for sodium chloride; not proof of the amount or type of salt in a package.",
+    "limitations": [
+      "PubChem aggregates depositor and computed data; consult the cited record sections for provenance.",
+      "Do not infer a product's total sodium from an ingredient-list salt entry."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "NCBI PubChem record checked 2026-12-12; record-level data provenance varies by section"
+  },
+  {
+    "id": "fsanz_food_additive_information",
+    "title": "What do food additives do?",
+    "publisher": "Food Standards Australia New Zealand (FSANZ)",
+    "source_type": "Food standards authority consumer guidance",
+    "official_url": "https://www.foodstandards.gov.au/consumer/additives/additiveinfo",
+    "publication_or_version_date": "Accessed 2026-12-12",
+    "applicable_region": "Australia and New Zealand; general food-science explanation",
+    "intended_use": "Plain-language explanation of food additive functional classes such as humectants.",
+    "limitations": [
+      "This is not Indian regulatory guidance and does not assess permission or conditions for an additive in a particular product.",
+      "General additive information does not establish the amount or exact technological function in a particular package."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "Official FSANZ consumer guidance checked 2026-12-12"
+  },
+  {
+    "id": "fsanz_sulphite_sensitivity_guidance",
+    "title": "Sulphites",
+    "publisher": "Food Standards Australia New Zealand (FSANZ)",
+    "source_type": "Food standards authority consumer guidance",
+    "official_url": "https://www.foodstandards.gov.au/consumer/additives/sulphite",
+    "publication_or_version_date": "Accessed 2026-12-12",
+    "applicable_region": "Australia and New Zealand; general sensitivity information",
+    "intended_use": "General information about sulphites and reported sensitivity reactions.",
+    "limitations": [
+      "This information is not a diagnosis or individual medical advice.",
+      "It does not establish the quantity of sulphites in a particular product."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "Official FSANZ consumer guidance checked 2026-12-12"
+  },
+  {
+    "id": "fda_fd_c_yellow_5",
+    "title": "Regulatory Status of Color Additives: FD&C Yellow No. 5",
+    "publisher": "U.S. Food and Drug Administration (FDA)",
+    "source_type": "Government color-additive database record",
+    "official_url": "https://hfpappexternal.fda.gov/scripts/Fdcc/index.cfm?id=FDCYellow5&set=ColorAdditives",
+    "publication_or_version_date": "Accessed 2026-12-12",
+    "applicable_region": "United States; color additive identity and U.S. regulatory record only",
+    "intended_use": "Reference identifying Tartrazine as FD&C Yellow No. 5 in the FDA color-additive record.",
+    "limitations": [
+      "U.S. status is not evidence of Indian permission or conditions of use.",
+      "This record does not verify the amount or use of colour in a particular package."
+    ],
+    "last_reviewed": "2026-12-12",
+    "verification_status": "Official FDA color-additive record checked 2026-12-12"
+  }
+]

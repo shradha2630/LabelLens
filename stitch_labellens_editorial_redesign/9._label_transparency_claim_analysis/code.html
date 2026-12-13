@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Label Transparency &amp; Claim Analysis — LabelLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F4EBDD',
+        'deep-espresso': '#29211D',
+        'muted-olive': '#69734E',
+        'forest-green': '#244B38',
+        'terracotta': '#C76E45',
+        'soft-beige': '#E7D7C3',
+        'off-white': '#FFFDF8',
+        'primary-30': '#274E3B',
+        'primary-90': '#C1EDD2',
+        'primary-95': '#CFFBE0',
+        'secondary-30': '#78310C',
+        'secondary-90': '#FFDBCD',
+        'secondary-95': '#FFEDE7',
+        'tertiary-90': '#DDE8BA',
+        'tertiary-95': '#EBF6C8',
+        'neutral-30': '#4F4540',
+        'neutral-40': '#675C57',
+        'neutral-50': '#80756F',
+        'neutral-80': '#D2C4BD',
+        'light-primary': '#244B38',
+        'light-on-primary': '#FFFDF8',
+        'light-primary-container': '#C1EDD2',
+        'light-on-primary-container': '#002113',
+        'light-secondary': '#C76E45',
+        'light-on-secondary': '#251D1A',
+        'light-secondary-container': '#FFDBCD',
+        'light-on-secondary-container': '#360F00',
+        'light-tertiary': '#69734E',
+        'light-on-tertiary': '#FFFDF8',
+        'light-tertiary-container': '#DDE8BA',
+        'light-on-tertiary-container': '#161E03',
+        'light-surface': '#F4EBDD',
+        'light-surface-dim': '#E7D7C3',
+        'light-surface-bright': '#FFFDF8',
+        'light-surface-container-lowest': '#FFFDF8',
+        'light-surface-container-low': '#F9F3E8',
+        'light-surface-container': '#E7D7C3',
+        'light-surface-container-high': '#DFCBB3',
+        'light-on-surface': '#29211D',
+        'light-surface-variant': '#E7D7C3',
+        'light-on-surface-variant': '#4F4540',
+        'light-outline': '#80756F',
+        'light-outline-variant': '#D2C4BD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFDF8',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col pb-24 lg:pb-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Unified Responsive Web Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 lg:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../01-landing/LandingHome.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md italic leading-none text-light-on-surface">LabelLens</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant">Read beyond the label</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary modules" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../04-product-analysis/ProductAnalysisDashboard.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Understand</a>
+          <a href="../09-label-transparency/LabelTransparencyReport.html" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Verify</a>
+          <a href="../06-product-comparison/ProductComparison.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Compare</a>
+          <a href="../08-ask-labellens/AskLabelLens.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Discover</a>
+          <a href="../07-scan-history/ScanHistory.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Track</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../08-ask-labellens/AskLabelLens.html" aria-label="Ask LabelLens" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+          </a>
+          <a href="../11-preferences/PreferencesSettings.html" aria-label="Language and Preferences" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">EN</span>
+          </a>
+          <a href="../02-scan-experience/ScanExperience.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-primary-30 transition-colors duration-state-change shadow-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Scan a Product</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Report Header -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg">
+        <div class="lg:col-span-8 flex flex-col gap-2">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-30">TRANSPARENCY &amp; CLAIM REPORT</span>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+            Saffola Classic Masala Oats
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            This report measures how completely and clearly the packaging supports its own front-of-pack statements. It evaluates label transparency, not nutritional healthiness or safety.
+          </p>
+        </div>
+
+        <div class="lg:col-span-4 grid grid-cols-2 gap-gutter-md">
+          <div class="p-gutter-md rounded-xl bg-light-surface-container-low border border-light-outline-variant">
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">LABEL COMPLETENESS</p>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums mt-1">91%</p>
+          </div>
+          <div class="p-gutter-md rounded-xl bg-light-surface-container-low border border-light-outline-variant">
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">OCR READABILITY</p>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums mt-1">96%</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Claims vs Label Evidence -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Front-of-pack claims vs. label evidence</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Claim 1: Supported -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CLAIM 01</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                  Supported by available information
+                </span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">“High in Fibre”</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Nutrition table declares <strong>9.4 g dietary fibre per 100 g</strong>, meeting the FSSAI threshold (≥ 6 g/100 g) for a “High Fibre” claim.
+              </p>
+            </div>
+          </article>
+
+          <!-- Claim 2: Supported -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CLAIM 02</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                  Supported by available information
+                </span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">“Made with Wholegrain Oats &amp; Millets”</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Rolled oats (52.4%) and jowar/ragi flakes (18.0%) are the top two ingredients by weight and carry explicit percentage declarations.
+              </p>
+            </div>
+          </article>
+
+          <!-- Claim 3: Needs further verification -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CLAIM 03</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">help</span>
+                  Needs further verification
+                </span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">“Real Vegetables Inside”</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Dehydrated carrot, peas, and onion appear in the ingredient list, but individual vegetable percentages are grouped under “Dehydrated Vegetables (4.2%)”.
+              </p>
+            </div>
+          </article>
+
+          <!-- Claim 4: Insufficient information -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CLAIM 04</span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">info</span>
+                  Insufficient information
+                </span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">“Source of Vitamin B1”</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                The Vitamin B1 % RDA line was partially obscured by a pouch crease (71% OCR confidence). Retake the nutrition panel to confirm.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Ingredient Order & Missing/Unclear Fields -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Ingredient order observations</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Cereal grains account for 70.4% of the formulation. Iodised salt appears at position 6 (ahead of turmeric and cumin), which explains the 1,079 mg sodium per 100g figure.
+          </p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Missing or uncertain fields</h2>
+          <ul class="list-disc list-inside text-body-md text-light-on-surface-variant space-y-1">
+            <li><strong>Vitamin B1 (% RDA):</strong> 71% OCR confidence due to pouch fold.</li>
+            <li><strong>Spice Blend Breakdown:</strong> Listed collectively as “Spices &amp; Condiments” without sub-percentages.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-2 py-1.5">
+      <div class="max-w-md mx-auto grid grid-cols-5 items-center text-center">
+        <a href="../01-landing/LandingHome.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../04-product-analysis/ProductAnalysisDashboard.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">biotech</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Analysis</span>
+        </a>
+        <a href="../02-scan-experience/ScanExperience.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="w-10 h-10 -mt-4 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-md">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">photo_camera</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Scan</span>
+        </a>
+        <a href="../06-product-comparison/ProductComparison.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">compare_arrows</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Compare</span>
+        </a>
+        <a href="../07-scan-history/ScanHistory.html" class="flex flex-col items-center gap-0.5 py-1 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Track</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

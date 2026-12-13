@@ -1,0 +1,577 @@
+[
+  {
+    "id": "potassium_sorbate",
+    "canonical_name": "Potassium sorbate",
+    "ins_number": "202",
+    "aliases": [],
+    "alternative_label_names": ["INS 202"],
+    "functional_categories": ["preservative"],
+    "what_it_does": "Potassium sorbate is used as a preservative to help inhibit the growth of certain yeasts and moulds in foods. Its presence does not establish the amount or its exact effect in this product.",
+    "why_manufacturers_use_it": "Manufacturers may use a preservative to help maintain product quality during storage.",
+    "label_interpretation": "This exact name or INS number identifies potassium sorbate as declared on the label. It does not show the amount or establish its specific purpose in this product.",
+    "considerations": [
+      "The name and INS number do not establish whether or how the additive is permitted in a particular Indian food category.",
+      "Presence on a label alone is not evidence that a product is unsafe."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=d379e6b8-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and functional class; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional class verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "sodium_benzoate",
+    "canonical_name": "Sodium benzoate",
+    "ins_number": "211",
+    "aliases": [],
+    "alternative_label_names": ["INS 211"],
+    "functional_categories": ["preservative"],
+    "what_it_does": "Codex lists sodium benzoate as a preservative. In plain language, this class of additive helps protect food from deterioration caused by microorganisms.",
+    "why_manufacturers_use_it": "Manufacturers may use a preservative to help maintain product quality during storage.",
+    "label_interpretation": "This exact name or INS number identifies sodium benzoate as declared on the label. It does not show the amount or establish its specific purpose in this product.",
+    "considerations": [
+      "The name and INS number do not establish whether or how the additive is permitted in a particular Indian food category.",
+      "Presence on a label alone is not evidence that a product is unsafe."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=0deae6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and functional class; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional class verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "acetic_acid_glacial",
+    "canonical_name": "Acetic acid, glacial",
+    "ins_number": "260",
+    "aliases": [],
+    "alternative_label_names": ["INS 260"],
+    "functional_categories": ["preservative", "acidity regulator"],
+    "what_it_does": "Codex lists acetic acid, glacial as a preservative and acidity regulator. An acidity regulator controls the acidity or alkalinity of a food.",
+    "why_manufacturers_use_it": "Manufacturers may use it to adjust acidity or for a preservative function in a formulation.",
+    "label_interpretation": "This exact name or INS number identifies acetic acid, glacial as declared on the label. It does not show the amount or which listed function applies in this product.",
+    "considerations": [
+      "The name and INS number do not establish whether or how the additive is permitted in a particular Indian food category.",
+      "Presence on a label alone is not evidence that a product is unsafe."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=d5e9e6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "citric_acid",
+    "canonical_name": "Citric acid",
+    "ins_number": "330",
+    "aliases": [],
+    "alternative_label_names": ["INS 330"],
+    "functional_categories": ["acidity regulator", "sequestrant", "colour retention agent", "antioxidant"],
+    "what_it_does": "As an acidity regulator, citric acid can adjust or control a food's acidity. Codex also lists it in other functional classes; its specific function in this product is not established by the label wording alone.",
+    "why_manufacturers_use_it": "Manufacturers may use it to adjust acidity or for another listed technological function in a formulation.",
+    "label_interpretation": "This exact name or INS number identifies citric acid as declared on the label. The code does not show the amount or the specific function in this product.",
+    "considerations": [
+      "A listed Codex function is general; it does not establish which function applies in a particular product.",
+      "The name and INS number do not establish Indian regulatory permission for a specific food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=d8e9e6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "glycerol",
+    "canonical_name": "Glycerol",
+    "ins_number": "422",
+    "aliases": ["glycerine"],
+    "alternative_label_names": ["INS 422"],
+    "functional_categories": ["humectant"],
+    "what_it_does": "Glycerol acts as a humectant: it helps retain moisture and maintain softness. FSANZ describes humectants as reducing moisture loss in foods.",
+    "why_manufacturers_use_it": "A humectant may be used to reduce moisture loss and help prevent a food from drying out.",
+    "label_interpretation": "The label wording identifies glycerol (INS 422). It does not state the amount or establish the exact effect in this product.",
+    "considerations": [
+      "This general functional explanation does not establish the amount used in this product.",
+      "The identity and function do not establish permission or conditions of use in a particular Indian food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "scope": "Registered international reference for food-additive identity and classes; not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fsanz_food_additive_information",
+        "scope": "General explanation of humectants; FSANZ gives glycerine as an example. Not a product-specific finding or Indian regulatory reference."
+      }
+    ],
+    "verification_status": "Identity and general humectant explanation referenced; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "sodium_metabisulphite",
+    "canonical_name": "Sodium metabisulphite",
+    "ins_number": "223",
+    "aliases": ["sodium metabisulfite", "sodium pyrosulphite", "sodium pyrosulfite"],
+    "alternative_label_names": ["INS 223"],
+    "functional_categories": ["preservative", "antioxidant", "bleaching agent", "flour treatment agent"],
+    "what_it_does": "Codex lists sodium metabisulphite (INS 223) in functional classes including preservative and antioxidant. A preservative helps protect food from deterioration; an antioxidant helps limit oxidation.",
+    "why_manufacturers_use_it": "Depending on the food and conditions, manufacturers may use it for a listed preservative, antioxidant, or other technological function.",
+    "label_interpretation": "The label wording identifies sodium metabisulphite (INS 223), a sulphite. The label does not establish its amount or exact function in this product.",
+    "considerations": [
+      "People with known sulphite sensitivity should heed the package declaration and follow advice from their healthcare professional. FSANZ notes that some sulphite-sensitive people, many of whom also have asthma, may react to sulphites.",
+      "This is general information, not a diagnosis or personal medical advice.",
+      "The identity and international functional classes do not establish permission or conditions of use in a particular Indian food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "scope": "Registered international reference for additive identity and functional classes; not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "scope": "Indian regulatory compendium for follow-up; additive permission, category, conditions, and limits were not assessed."
+      },
+      {
+        "source_id": "fsanz_sulphite_sensitivity_guidance",
+        "scope": "General information about sulphite sensitivity; not a diagnosis or product-specific assessment."
+      }
+    ],
+    "verification_status": "Identity and general functional classes referenced; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "tartrazine",
+    "canonical_name": "Tartrazine",
+    "ins_number": "102",
+    "aliases": ["FD&C Yellow No. 5", "FD&C Yellow 5"],
+    "alternative_label_names": ["INS 102"],
+    "functional_categories": ["colour"],
+    "what_it_does": "Tartrazine is a synthetic food colour used to add colour. Codex lists INS 102 as a colour, and the FDA identifies Tartrazine as FD&C Yellow No. 5 in its color-additive record.",
+    "why_manufacturers_use_it": "A colour additive may be used to add or restore colour in a food. The particular reason for its use in this product is not established by the label wording.",
+    "label_interpretation": "The package wording identifies Tartrazine (INS 102) as the declared colour. It does not state the amount or establish permission in this product's food category.",
+    "considerations": [
+      "The FDA reference describes U.S. status only and does not establish Indian permission.",
+      "The identity does not verify the amount or use of colour in this product."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "scope": "Registered international reference for INS 102 identity and colour class; not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fda_fd_c_yellow_5",
+        "scope": "Official U.S. FDA identity and color-additive record for Tartrazine; U.S. status only."
+      }
+    ],
+    "verification_status": "Identity and general colour class referenced; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "xanthan_gum",
+    "canonical_name": "Xanthan gum",
+    "ins_number": "415",
+    "aliases": [],
+    "alternative_label_names": ["INS 415"],
+    "functional_categories": ["thickener", "stabilizer", "emulsifier", "foaming agent"],
+    "what_it_does": "Codex lists xanthan gum in several functional classes. As a thickener it increases food viscosity; as a stabilizer it helps maintain a uniform dispersion.",
+    "why_manufacturers_use_it": "Manufacturers may use it to adjust thickness or help keep a product's components evenly dispersed.",
+    "label_interpretation": "This exact name or INS number identifies xanthan gum as declared on the label. It does not show the amount or which listed function applies in this product.",
+    "considerations": [
+      "A listed Codex function is general; it does not establish the additive's exact role in a particular product.",
+      "The name and INS number do not establish Indian regulatory permission for a specific food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=f979e6b8-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "acetylated_distarch_adipate",
+    "canonical_name": "Acetylated distarch adipate",
+    "ins_number": "1422",
+    "aliases": [],
+    "alternative_label_names": ["INS 1422"],
+    "functional_categories": ["thickener", "stabilizer", "emulsifier"],
+    "what_it_does": "Acetylated distarch adipate is a modified starch additive. Codex lists it as a thickener, stabilizer, and emulsifier.",
+    "why_manufacturers_use_it": "Manufacturers may use it to adjust thickness, help maintain a uniform mixture, or support an emulsion, depending on the formulation.",
+    "label_interpretation": "This exact name or INS number identifies acetylated distarch adipate as declared on the label. It does not show the amount or its exact function in this product.",
+    "considerations": [
+      "A listed Codex function is general; it does not establish the additive's exact role in a particular product.",
+      "The name and INS number do not establish Indian regulatory permission for a specific food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=c4e9e6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "lecithin_322_i",
+    "canonical_name": "Lecithin",
+    "ins_number": "322(i)",
+    "aliases": [],
+    "alternative_label_names": ["INS 322(i)"],
+    "functional_categories": ["flour treatment agent", "emulsifier", "antioxidant"],
+    "what_it_does": "Codex identifies lecithin (322(i)) and lists it in several functional classes, including emulsifier. An emulsifier helps form or maintain a uniform mixture of phases that would otherwise separate.",
+    "why_manufacturers_use_it": "Manufacturers may use it to help ingredients such as oil and water mix, or for another listed technological function in a formulation.",
+    "label_interpretation": "This exact name or INS number identifies lecithin (322(i)) as declared on the label. It does not identify its source, amount, or specific function in this product.",
+    "considerations": [
+      "Do not infer whether lecithin came from soy or another source unless the label says so.",
+      "The name and INS number do not establish Indian regulatory permission for a specific food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=117ae6b8-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "mono_diglycerides_fatty_acids",
+    "canonical_name": "Mono- and di-glycerides of fatty acids",
+    "ins_number": "471",
+    "aliases": [],
+    "alternative_label_names": ["INS 471"],
+    "functional_categories": ["stabilizer", "emulsifier", "antifoaming agent", "glazing agent"],
+    "what_it_does": "Codex lists mono- and di-glycerides of fatty acids in several functional classes, including emulsifier and stabilizer.",
+    "why_manufacturers_use_it": "Manufacturers may use an emulsifier to help maintain a uniform mixture, or use another listed function depending on the formulation.",
+    "label_interpretation": "This exact name or INS number identifies mono- and di-glycerides of fatty acids as declared on the label. It does not show the amount, source fats, or specific function in this product.",
+    "considerations": [
+      "The name alone does not identify the source of the fatty acids.",
+      "The name and INS number do not establish Indian regulatory permission for a specific food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=d979e6b8-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "sodium_hydrogen_carbonate",
+    "canonical_name": "Sodium hydrogen carbonate",
+    "ins_number": "500(ii)",
+    "aliases": [],
+    "alternative_label_names": ["INS 500(ii)"],
+    "functional_categories": ["raising agent", "acidity regulator", "thickener", "anticaking agent", "stabilizer"],
+    "what_it_does": "Codex identifies sodium hydrogen carbonate (500(ii)) in several functional classes. As a raising agent, it releases gas that increases the volume of dough or batter.",
+    "why_manufacturers_use_it": "Manufacturers may use it for a raising function or another listed technological function, depending on the formulation.",
+    "label_interpretation": "This exact name or INS number identifies sodium hydrogen carbonate as declared on the label. It does not show the amount or the function used in this product.",
+    "considerations": [
+      "Do not assume it is being used as a raising agent solely from its presence; the product-specific function is not established by the code alone.",
+      "The name and INS number do not establish Indian regulatory permission for a specific food category."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=f2e9e6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and listed functional classes; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "monosodium_l_glutamate",
+    "canonical_name": "Monosodium L-glutamate",
+    "ins_number": "621",
+    "aliases": ["monosodium glutamate"],
+    "alternative_label_names": ["INS 621"],
+    "functional_categories": ["flavour enhancer"],
+    "what_it_does": "Codex lists monosodium L-glutamate as a flavour enhancer, a class of additive that enhances a food's existing taste or odour.",
+    "why_manufacturers_use_it": "Manufacturers may use it to enhance existing flavour in a formulation.",
+    "label_interpretation": "This exact name or INS number identifies monosodium L-glutamate as declared on the label. It does not state the amount or establish a health effect.",
+    "considerations": [
+      "The code identifies the additive, not its amount or specific use in the product.",
+      "Presence on a label alone is not evidence that a product is unsafe."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=31eae6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and functional class; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional class verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "disodium_5_guanylate",
+    "canonical_name": "Disodium 5'-guanylate",
+    "ins_number": "627",
+    "aliases": [],
+    "alternative_label_names": ["INS 627"],
+    "functional_categories": ["flavour enhancer"],
+    "what_it_does": "Codex lists disodium 5'-guanylate as a flavour enhancer, a class of additive that enhances a food's existing taste or odour.",
+    "why_manufacturers_use_it": "Manufacturers may use it to enhance existing flavour in a formulation.",
+    "label_interpretation": "This exact name or INS number identifies disodium 5'-guanylate as declared on the label. It does not state the amount or establish a health effect.",
+    "considerations": [
+      "The code identifies the additive, not its amount or specific use in the product.",
+      "Presence on a label alone is not evidence that a product is unsafe."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=33eae6be-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and functional class; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional class verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "caramel_iv_sulfite_ammonia",
+    "canonical_name": "Caramel IV - sulfite ammonia caramel",
+    "ins_number": "150d",
+    "aliases": [],
+    "alternative_label_names": ["INS 150d"],
+    "functional_categories": ["colour"],
+    "what_it_does": "Codex identifies caramel IV - sulfite ammonia caramel as a colour additive. The Codex colour class covers additives that add or restore colour in food.",
+    "why_manufacturers_use_it": "Manufacturers may use a colour additive to add or restore colour in a formulation.",
+    "label_interpretation": "This exact name or INS number identifies caramel IV as declared on the label. It does not state the amount or establish the specific purpose in this product.",
+    "considerations": [
+      "The name identifies a Codex additive entry; it does not establish the product's exact formulation or Indian regulatory status.",
+      "Presence on a label alone is not evidence that a product is unsafe."
+    ],
+    "source_references": [
+      {
+        "source_id": "codex_general_standard_food_additives_gsfa",
+        "record_url": "https://codex.fao.org/codex-texts/codex-online-databases/gsfa/food-additives-list/food-additive-details?additiveId=247ae6b8-249a-f111-b8dc-70a8a5613865",
+        "scope": "Codex identity, INS number, and functional class; international reference only, not proof of Indian regulatory permission."
+      },
+      {
+        "source_id": "fssai_food_products_standards_additives_2011",
+        "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf",
+        "scope": "Indian regulatory reference for follow-up only; additive-specific permission, food categories, conditions, and limits were not verified here. Original Gazette notifications prevail."
+      }
+    ],
+    "verification_status": "Codex identity and functional class verified; Indian permission not assessed",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "disodium_diphosphate",
+    "canonical_name": "Disodium diphosphate",
+    "ins_number": "450(i)",
+    "aliases": [],
+    "alternative_label_names": ["INS 450(i)"],
+    "functional_categories": ["acidity regulator", "emulsifier", "emulsifying salt", "humectant", "raising agent", "sequestrant", "stabilizer", "thickener"],
+    "what_it_does": "Codex identifies disodium diphosphate (INS 450(i)) in several functional classes, including raising agent. Its precise action in this product is not established by the label.",
+    "why_manufacturers_use_it": "A manufacturer may use it for one of its listed technological functions; the package does not identify which function applies here.",
+    "label_interpretation": "The package lists INS 450(i) under raising agents. This identifies the declared additive but does not state its amount or establish Indian regulatory permission for this food category.",
+    "considerations": ["Codex functional classes are general and do not establish the function, amount, or permission for this particular product in India."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/gsfaonline/additives/results.html?ins=450&searchBy=ins", "scope": "Codex identity and functional classes for INS 450(i); international reference only, not proof of Indian regulatory permission."},
+      {"source_id": "fssai_food_products_standards_additives_2011", "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf", "scope": "Indian regulatory reference for follow-up only; food category, conditions, and limits not assessed."}
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "calcium_dihydrogen_diphosphate",
+    "canonical_name": "Calcium dihydrogen diphosphate",
+    "ins_number": "450(vii)",
+    "aliases": [],
+    "alternative_label_names": ["INS 450(vii)"],
+    "functional_categories": ["acidity regulator", "emulsifier", "emulsifying salt", "humectant", "raising agent", "sequestrant", "stabilizer"],
+    "what_it_does": "Codex lists calcium dihydrogen diphosphate (INS 450(vii)) in several functional classes, including raising agent. The label does not establish its exact action in this product.",
+    "why_manufacturers_use_it": "A manufacturer may use it for one of its listed technological functions; the package does not identify which function applies here.",
+    "label_interpretation": "The package lists INS 450(vii) under raising agents. This identifies the declared additive but does not state its amount or establish Indian regulatory permission for this food category.",
+    "considerations": ["Codex functional classes are general and do not establish the function, amount, or permission for this particular product in India."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/gsfaonline/additives/results.html?ins=450&searchBy=ins", "scope": "Codex identity and functional classes for INS 450(vii); international reference only, not proof of Indian regulatory permission."},
+      {"source_id": "fssai_food_products_standards_additives_2011", "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf", "scope": "Indian regulatory reference for follow-up only; food category, conditions, and limits not assessed."}
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "ammonium_hydrogen_carbonate",
+    "canonical_name": "Ammonium hydrogen carbonate",
+    "ins_number": "503(ii)",
+    "aliases": ["ammonium bicarbonate"],
+    "alternative_label_names": ["INS 503(ii)"],
+    "functional_categories": ["acidity regulator", "raising agent"],
+    "what_it_does": "Codex identifies ammonium hydrogen carbonate (INS 503(ii)) as an acidity regulator and raising agent. The label does not establish its exact action in this product.",
+    "why_manufacturers_use_it": "A manufacturer may use a raising agent to help a dough or batter rise; the package identifies it only as part of the raising-agent group.",
+    "label_interpretation": "The package lists INS 503(ii) under raising agents. This identifies the declared additive but does not state its amount or establish Indian regulatory permission for this food category.",
+    "considerations": ["Codex functional classes are general and do not establish the function, amount, or permission for this particular product in India."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/gsfaonline/additives/details.html?id=333", "scope": "Codex identity and functional classes for INS 503(ii); international reference only, not proof of Indian regulatory permission."},
+      {"source_id": "fssai_food_products_standards_additives_2011", "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf", "scope": "Indian regulatory reference for follow-up only; food category, conditions, and limits not assessed."}
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "carrageenan",
+    "canonical_name": "Carrageenan",
+    "ins_number": "407",
+    "aliases": [],
+    "alternative_label_names": ["INS 407"],
+    "functional_categories": ["bulking agent", "carrier", "emulsifier", "gelling agent", "glazing agent", "humectant", "stabilizer", "thickener"],
+    "what_it_does": "Codex lists carrageenan (INS 407) in functional classes including stabilizer and thickener. A thickener increases viscosity; the label does not establish which function applies here.",
+    "why_manufacturers_use_it": "A manufacturer may use it to affect texture or help maintain a uniform product, depending on the formulation.",
+    "label_interpretation": "The package lists INS 407 under stabilizers. This identifies the declared additive but does not state its amount or establish Indian regulatory permission for this food category.",
+    "considerations": ["Codex functional classes are general and do not establish the function, amount, or permission for this particular product in India."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/gsfaonline/additives/details.html?id=49", "scope": "Codex identity and functional classes for INS 407; international reference only, not proof of Indian regulatory permission."},
+      {"source_id": "fssai_food_products_standards_additives_2011", "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf", "scope": "Indian regulatory reference for follow-up only; food category, conditions, and limits not assessed."}
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "polyglycerol_esters_fatty_acids",
+    "canonical_name": "Polyglycerol esters of fatty acids",
+    "ins_number": "475",
+    "aliases": ["polyglycerol esters of fatty acid"],
+    "alternative_label_names": ["INS 475"],
+    "functional_categories": ["emulsifier", "stabilizer"],
+    "what_it_does": "Codex lists polyglycerol esters of fatty acids (INS 475) as an emulsifier and stabilizer. An emulsifier helps a mixture of ingredients remain uniform; its precise role in this product is not established.",
+    "why_manufacturers_use_it": "A manufacturer may use it to help maintain a uniform mixture or texture, depending on the formulation.",
+    "label_interpretation": "The package lists polyglycerol esters of fatty acids within the emulsifier group. It does not state the amount or establish Indian regulatory permission for this food category.",
+    "considerations": ["The label states the fatty-acid esters are from palm oil; no further source or amount is inferred." , "Codex functional classes do not establish the function or permission for this particular product in India."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/gsfaonline/additives/details.html?id=128", "scope": "Codex identity and functional classes for INS 475; international reference only, not proof of Indian regulatory permission."},
+      {"source_id": "fssai_food_products_standards_additives_2011", "record_url": "https://www.fssai.gov.in/docs/food-law/regulations/compendium/food-products-standards/Chapter%203_Substances%20added%20to%20food(1).pdf", "scope": "Indian regulatory reference for follow-up only; food category, conditions, and limits not assessed."}
+    ],
+    "verification_status": "Codex identity and functional classes verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "salts_fatty_acids_470_i",
+    "canonical_name": "Salts of myristic, palmitic and stearic acids with ammonia, calcium, potassium and sodium",
+    "ins_number": "470(i)",
+    "aliases": [],
+    "alternative_label_names": ["INS 470(i)"],
+    "functional_categories": ["anticaking agent", "emulsifier", "stabilizer"],
+    "what_it_does": "Codex identifies these salts in functional classes including emulsifier and stabilizer. The package names the salts within its emulsifier group, but does not print an INS number or establish their amount.",
+    "why_manufacturers_use_it": "The package places the salts within an emulsifier mixture; this identifies the declared group, not the precise contribution of each component.",
+    "label_interpretation": "The package wording is consistent with the Codex identity for INS 470(i), but the code is not printed on the supplied package image. The name match is a catalogue interpretation, not an extracted code.",
+    "considerations": ["The package does not print INS 470(i); keep the original ingredient wording visible and do not treat this catalogue match as an extracted number.", "Indian permission for this product category has not been assessed."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FShared%2BDocuments%252FArchive%252FMeetings%252FCCFA%252Fccfa47%252Ffa47_info_01_table1e.pdf#page=187", "scope": "Codex identity and functional classes; the package does not state this INS code, and no product-specific permission is inferred."}
+    ],
+    "verification_status": "Codex identity matched to package wording; code not printed; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "propylene_glycol_esters_fatty_acids",
+    "canonical_name": "Propylene glycol esters of fatty acids",
+    "ins_number": "477",
+    "aliases": [],
+    "alternative_label_names": ["INS 477"],
+    "functional_categories": ["emulsifier"],
+    "what_it_does": "FAO/JECFA describes these as esters of propylene glycol with fatty acids and lists emulsifier as their functional use. The package places them in an emulsifier group.",
+    "why_manufacturers_use_it": "An emulsifier can help ingredients remain mixed; the label does not establish its specific effect or amount in this product.",
+    "label_interpretation": "The package lists propylene glycol esters of fatty acids within the emulsifier group and says they are from palm oil. INS 477 is a catalogue identity; the number itself is not printed in this ingredient text.",
+    "considerations": ["The label does not print INS 477; retain the package wording and distinguish the catalogue identity from an extracted INS number.", "The general function does not establish product-specific effect or Indian regulatory permission."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/4/w6355e/w6355e0v.htm", "scope": "FAO/JECFA identity and functional use for INS 477; not evidence of Indian product-category permission."}
+    ],
+    "verification_status": "FAO/JECFA identity and emulsifier function verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "lecithin",
+    "canonical_name": "Lecithin",
+    "ins_number": "322",
+    "aliases": [],
+    "alternative_label_names": ["INS 322"],
+    "functional_categories": ["emulsifier"],
+    "what_it_does": "Codex identifies lecithin as an emulsifier. An emulsifier helps a mixture of ingredients remain uniform. The label does not state its precise role in this product.",
+    "why_manufacturers_use_it": "A manufacturer may use an emulsifier to help maintain a uniform mixture, depending on the formulation.",
+    "label_interpretation": "The package lists lecithin from soyabean within an emulsifier group. It does not state the amount or a lecithin subtype.",
+    "considerations": ["The label names soyabean as the source; no more specific lecithin subtype is inferred.", "The identity does not establish Indian regulatory permission for this food category."],
+    "source_references": [
+      {"source_id": "codex_general_standard_food_additives_gsfa", "record_url": "https://www.fao.org/gsfaonline/additives/results.html?ins=322&searchBy=ins", "scope": "Codex identity and general functional class; not proof of Indian product-category permission."}
+    ],
+    "verification_status": "Codex identity and functional class verified; Indian permission not assessed",
+    "verified_on": "2026-12-13"
+  }
+]
